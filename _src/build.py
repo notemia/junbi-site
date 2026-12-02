@@ -5,8 +5,8 @@ import html, os, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); SITE = os.path.expanduser(os.environ.get('JUNBI_OUT', os.path.dirname(HERE))); sys.path.insert(0, HERE)
 from langs import L
 from extra import X
-for c, x in X.items():      # 2026-11-27: the full-game purchase and Game Center; the old short version said "no in-app purchases"
-    t = L[c]; t['updated'] = t['updated'].replace('25', '27'); secs = list(t['sections'])
+for c, x in X.items():      # 2026-11-27: the full-game purchase and Game Center; 2026-12-02: Google Play (Android)
+    t = L[c]; t['updated'] = x['updated']; secs = list(t['sections'])
     secs[0] = (secs[0][0], [x['short']]); secs[2:2] = [(x['buy'][0], [x['buy'][1]]), (x['gc'][0], [x['gc'][1]])]; t['sections'] = secs
     faq = list(t['faq']); faq.insert(3, x['restore']); t['faq'] = faq
 # Since 2026-11-27 the site lives at https://notemia.app/junbi/ (folder junbi/ of the notemia/app repo, the site of all Notemia apps):
