@@ -9,11 +9,15 @@ for c, x in X.items():      # 2026-11-27: the full-game purchase and Game Center
     t = L[c]; t['updated'] = x['updated']; secs = list(t['sections'])
     secs[0] = (secs[0][0], [x['short']]); secs[2:2] = [(x['buy'][0], [x['buy'][1]]), (x['gc'][0], [x['gc'][1]])]; t['sections'] = secs
     faq = list(t['faq']); faq.insert(3, x['restore']); t['faq'] = faq
+from stats import S
+for c, x in S.items():      # 2026-12-12: anonymous usage statistics (TelemetryDeck), after Game Center
+    t = L[c]; t['updated'] = x['updated']; t['td_label'] = x['td_label']; secs = list(t['sections'])
+    secs[0] = (secs[0][0], [x['short']]); secs.insert(4, (x['stats'][0], [x['stats'][1]])); t['sections'] = secs
 # Since 2026-11-27 the site lives at https://notemia.app/junbi/ (folder junbi/ of the notemia/app repo, the site of all Notemia apps):
 #   JUNBI_OUT=~/path/to/app/junbi python3 _src/build.py      builds there
 #   python3 _src/build.py redirect                           turns this repo (notemia.github.io/junbi-site) into redirects to it
 BASE = os.environ.get('JUNBI_BASE', 'https://notemia.app/junbi/')
-MAIL = 'helpyoutofeel@gmail.com'; UNITY = 'https://unity.com/legal/privacy-policy'
+MAIL = 'helpyoutofeel@gmail.com'; UNITY = 'https://unity.com/legal/privacy-policy'; TD = 'https://telemetrydeck.com/privacy/'
 STORE = ''   # App Store address of the app, once it is live
 ORDER = [('en', '', 'English'), ('ru', 'ru/', 'Русский'), ('fr', 'fr/', 'Français'), ('de', 'de/', 'Deutsch'), ('es', 'es/', 'Español'),
          ('pt-br', 'pt-br/', 'Português (Brasil)'), ('pl', 'pl/', 'Polski'), ('tr', 'tr/', 'Türkçe'), ('ar', 'ar/', 'العربية'),
@@ -58,7 +62,7 @@ def page(code, folder, kind):
         for hd, ps in t['sections']:
             h.append(f'<h2>{e(hd)}</h2>')
             for p in ps:
-                p = e(p).replace('{unity}', f'<a href="{UNITY}" rel="noopener">{e(t["unity_label"])}</a>').replace('{mail}', f'<a href="mailto:{MAIL}">{MAIL}</a>')
+                p = e(p).replace('{unity}', f'<a href="{UNITY}" rel="noopener">{e(t["unity_label"])}</a>').replace('{mail}', f'<a href="mailto:{MAIL}">{MAIL}</a>').replace('{td}', f'<a href="{TD}" rel="noopener">{e(t.get("td_label", "TelemetryDeck"))}</a>')
                 h.append(f'<p>{p}</p>')
     else:
         h.append(f'<h1>{e(t["sup_title"])}</h1><p>{e(t["sup_intro"])}</p><p><a class="btn" href="mailto:{MAIL}?subject=Junbi">{e(t["sup_mail"])}: {MAIL}</a></p><h2>{e(t["sup_faq"])}</h2>')
