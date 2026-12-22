@@ -2,14 +2,14 @@
 Copy: copy_.py; the game's own words: game.json (pull_game.py); pictures: media/ (media.py). Called by _src/build.py."""
 import hashlib, html, json, os, re, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-from copy_ import C, O
+from copy_ import C, O, BIO
 G = json.load(open(HERE + '/game.json', encoding='utf-8'))
 APP = '6835348640'; STORE = f'https://apps.apple.com/app/id{APP}'
-# folder of the language, hreflang, its own name, its privacy and support pages (en where they are not translated yet)
+# folder of the language, hreflang, its own name, the folder of its privacy and support pages (es-MX: the Spanish ones)
 LANGS = [('en', '', 'en', 'English', ''), ('ru', 'ru/', 'ru', 'Русский', 'ru/'), ('fr', 'fr/', 'fr', 'Français', 'fr/'), ('de', 'de/', 'de', 'Deutsch', 'de/'), ('es', 'es/', 'es', 'Español', 'es/'),
-         ('es-mx', 'es-mx/', 'es-MX', 'Español (México)', 'es/'), ('pt-br', 'pt-br/', 'pt-BR', 'Português (Brasil)', 'pt-br/'), ('it', 'it/', 'it', 'Italiano', ''), ('pl', 'pl/', 'pl', 'Polski', 'pl/'), ('tr', 'tr/', 'tr', 'Türkçe', 'tr/'),
-         ('ar', 'ar/', 'ar', 'العربية', 'ar/'), ('ko', 'ko/', 'ko', '한국어', 'ko/'), ('ja', 'ja/', 'ja', '日本語', ''), ('zh-hans', 'zh-hans/', 'zh-Hans', '简体中文', 'zh-hans/'), ('zh-hant', 'zh-hant/', 'zh-Hant', '繁體中文', 'zh-hant/'),
-         ('vi', 'vi/', 'vi', 'Tiếng Việt', ''), ('th', 'th/', 'th', 'ไทย', ''), ('id', 'id/', 'id', 'Bahasa Indonesia', '')]
+         ('es-mx', 'es-mx/', 'es-MX', 'Español (México)', 'es/'), ('pt-br', 'pt-br/', 'pt-BR', 'Português (Brasil)', 'pt-br/'), ('it', 'it/', 'it', 'Italiano', 'it/'), ('pl', 'pl/', 'pl', 'Polski', 'pl/'), ('tr', 'tr/', 'tr', 'Türkçe', 'tr/'),
+         ('ar', 'ar/', 'ar', 'العربية', 'ar/'), ('ko', 'ko/', 'ko', '한국어', 'ko/'), ('ja', 'ja/', 'ja', '日本語', 'ja/'), ('zh-hans', 'zh-hans/', 'zh-Hans', '简体中文', 'zh-hans/'), ('zh-hant', 'zh-hant/', 'zh-Hant', '繁體中文', 'zh-hant/'),
+         ('vi', 'vi/', 'vi', 'Tiếng Việt', 'vi/'), ('th', 'th/', 'th', 'ไทย', 'th/'), ('id', 'id/', 'id', 'Bahasa Indonesia', 'id/')]
 # languages of the page that the game in the App Store does not have yet: they show the line "comes with the next update". Empty this when that version is out.
 SOON = {'ja', 'vi', 'th', 'id', 'it'}
 ORDER = ['marcus', 'yuna', 'kerem', 'lucia', 'tommy', 'astrid', 'rafael', 'amara', 'gleb', 'valeria']      # Marcus first: he is the free fighter
@@ -17,7 +17,7 @@ BELTS = [('white', '#fbfcfe', '#0a0d14', '46%', '66%'), ('yellow', '#f3c22b', '#
 PLACES = [('hanok', 25), ('jeju', 66), ('paris', 20), ('istanbul', 66), ('beijing', 58), ('chichen', 72)]      # x: where the kick is in the picture, for the narrow slabs
 # long words of the heading: its size next to the lapel (on a wide screen)
 PHONE = '(max-width:820px),(max-aspect-ratio:1/1)'; WIDE = '(min-width:820.02px) and (min-aspect-ratio:1001/1000)'      # the two layouts, as in style.css and replay.js
-HS = {'it': .74, 'pt-br': .86, 'ja': .8, 'id': .82, 'ru': .94, 'de': .77, 'vi': .76, 'fr': .92, 'es-mx': .81, 'th': .86}
+HS = {'it': .74, 'pt-br': .86, 'ja': .8, 'id': .82, 'ru': .92, 'de': .77, 'vi': .73, 'fr': .84, 'es': .82, 'es-mx': .81, 'th': .86, 'pl': .88}
 SYS = {'ar': '"Geeza Pro","SF Arabic","Segoe UI","Noto Naskh Arabic",Tahoma,sans-serif', 'ko': '"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif', 'ja': '"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif',
        'zh-hans': '"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif', 'zh-hant': '"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif'}
 FALL = '-apple-system,"Segoe UI",Roboto,Arial,sans-serif'
@@ -59,7 +59,7 @@ def ver(name, ext='avif'):
     return _v[k]
 
 def body(code, folder, labels, mail):
-    c, g = C[code], G[code]; up = '../' * folder.count('/'); fs = {f['id']: f for f in g['fighters']}; opens = {**g['opens'], **O.get(code, {})}; help_ = up + next(l[4] for l in LANGS if l[0] == code)
+    c, g = C[code], G[code]; up = '../' * folder.count('/'); fs = {f['id']: {**f, 'bio': BIO.get((code, f['id']), f['bio'])} for f in g['fighters']}; opens = {**g['opens'], **O.get(code, {})}; help_ = up + next(l[4] for l in LANGS if l[0] == code)
     opens.update(white=c['white'], green=c['green']); h = []; w = h.append
     v, vs = ver('hero'), ver('hero-s')
     w(f'<header class="hero hit"' + (f' style="--hs:{HS[code]}"' if code in HS else '') + '>' + f'<div class="pic"><picture><source media="{PHONE}" type="image/avif" srcset="{up}a/hero-s.avif?v={vs}"><source media="{PHONE}" srcset="{up}a/hero-s.webp?v={vs}"><source type="image/avif" srcset="{up}a/hero.avif?v={v}">'

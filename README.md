@@ -8,7 +8,9 @@ It is served from the folder `junbi/` of the `notemia/app` repository; the sourc
   - `page.py` the page and its SEO (hreflang, structured data, share card); `style.css`, `replay.js` (both go inside the page)
   - `media/` pictures and the hero replay, cut from `~/Documents/Junbi-promo` by `python3 _src/landing/media.py`; `qr.svg` the App Store code; `fonts/` sources (SIL OFL), cut to the letters of each page while building
   - `SOON` in `page.py`: languages that the released game does not have yet (ja, vi, th, id, it). Their pages say so. **Empty it when that version is in the App Store.**
-- **Privacy policy and support**, 12 languages: `_src/langs.py`, `extra.py`, `stats.py`. The pages of ja, vi, th, id and it link to the English ones.
+- **Privacy policy and support**, 17 languages (es-MX uses the Spanish pages): `_src/langs.py` with `extra.py` and `stats.py`; ja, vi, th, id and it are in `_src/langs_new.py`, already merged. When the policy changes, change both places.
+- All landing texts and the five new policies were proofread on 2026-12-22 by AI editors, one per language group, not by people.
+  `BIO` and `O` in `copy_.py` hold lines corrected here before the game's own tables: remove them when the game has the same text.
 
 Build into a clone of `notemia/app` (needs Python with `fonttools` and `brotli`):
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Builds the Junbi site: the landing page in the 18 languages of the game (_src/landing, see its page.py), privacy policy and support in 12. Run from the repo root: python3 _src/build.py
-Needs fonttools and brotli (the landing's fonts are cut to the letters each page uses). Copy of the privacy and support pages lives in _src/langs.py. English also serves en-GB, Spanish also serves es-MX (same URLs in App Store Connect)."""
+"""Builds the Junbi site: the landing page in the 18 languages of the game (_src/landing, see its page.py), privacy policy and support in 17. Run from the repo root: python3 _src/build.py
+Needs fonttools and brotli (the landing's fonts are cut to the letters each page uses). Copy of the privacy and support pages lives in _src/langs.py and langs_new.py. English also serves en-GB, Spanish also serves es-MX (same URLs in App Store Connect)."""
 import html, os, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); SITE = os.path.expanduser(os.environ.get('JUNBI_OUT', os.path.dirname(HERE))); sys.path.insert(0, HERE)
 from langs import L
@@ -13,6 +13,7 @@ from stats import S
 for c, x in S.items():      # 2026-12-12: anonymous usage statistics (TelemetryDeck), after Game Center
     t = L[c]; t['updated'] = x['updated']; t['td_label'] = x['td_label']; secs = list(t['sections'])
     secs[0] = (secs[0][0], [x['short']]); secs.insert(4, (x['stats'][0], [x['stats'][1]])); t['sections'] = secs
+from langs_new import N; L.update(N)      # 2026-12-22: ja, vi, th, id, it, already merged
 # Since 2026-11-27 the site lives at https://notemia.app/junbi/ (folder junbi/ of the notemia/app repo, the site of all Notemia apps):
 #   JUNBI_OUT=~/path/to/app/junbi python3 _src/build.py      builds there
 #   python3 _src/build.py redirect                           turns this repo (notemia.github.io/junbi-site) into redirects to it
@@ -21,8 +22,9 @@ MAIL = 'helpyoutofeel@gmail.com'; UNITY = 'https://unity.com/legal/privacy-polic
 STORE = ''   # App Store address of the app, once it is live
 ORDER = [('en', '', 'English'), ('ru', 'ru/', 'Русский'), ('fr', 'fr/', 'Français'), ('de', 'de/', 'Deutsch'), ('es', 'es/', 'Español'),
          ('pt-br', 'pt-br/', 'Português (Brasil)'), ('pl', 'pl/', 'Polski'), ('tr', 'tr/', 'Türkçe'), ('ar', 'ar/', 'العربية'),
-         ('ko', 'ko/', '한국어'), ('zh-hans', 'zh-hans/', '简体中文'), ('zh-hant', 'zh-hant/', '繁體中文')]
-HREFLANG = {'en': 'en', 'ru': 'ru', 'fr': 'fr', 'de': 'de', 'es': 'es', 'pt-br': 'pt-BR', 'pl': 'pl', 'tr': 'tr', 'ar': 'ar', 'ko': 'ko', 'zh-hans': 'zh-Hans', 'zh-hant': 'zh-Hant'}
+         ('ko', 'ko/', '한국어'), ('zh-hans', 'zh-hans/', '简体中文'), ('zh-hant', 'zh-hant/', '繁體中文'),
+         ('ja', 'ja/', '日本語'), ('vi', 'vi/', 'Tiếng Việt'), ('th', 'th/', 'ไทย'), ('id', 'id/', 'Bahasa Indonesia'), ('it', 'it/', 'Italiano')]
+HREFLANG = {'en': 'en', 'ru': 'ru', 'fr': 'fr', 'de': 'de', 'es': 'es', 'pt-br': 'pt-BR', 'pl': 'pl', 'tr': 'tr', 'ar': 'ar', 'ko': 'ko', 'zh-hans': 'zh-Hans', 'zh-hant': 'zh-Hant', 'ja': 'ja', 'vi': 'vi', 'th': 'th', 'id': 'id', 'it': 'it'}
 e = lambda s: html.escape(s, quote=False)
 import hashlib; IV = hashlib.md5(open(os.path.join(os.path.dirname(HERE), 'icon.png'), 'rb').read()).hexdigest()[:8]      # ?v= on the icon: a new icon is not hidden by caches
 CSS = """:root{--bg:#fff;--fg:#14161c;--mut:#5b6170;--card:#f4f5f8;--line:#e3e5ea;--acc:#c8102e;--acc2:#003087}
@@ -70,6 +72,7 @@ def page(code, folder, kind):
 
 if sys.argv[1:] == ['redirect']:
     for c, f, _ in ORDER:
+        if c in N: continue      # these languages never lived at the old address
         for kind in ('', 'privacy.html', 'support.html'):
             u = BASE + f + kind
             open(os.path.join(SITE, f, kind or 'index.html'), 'w', encoding='utf-8').write(f'<!doctype html><html lang="{HREFLANG[c]}"><head><meta charset="utf-8"><title>Junbi</title><link rel="canonical" href="{u}"><meta http-equiv="refresh" content="0; url={u}"><meta name="robots" content="noindex"></head><body><a href="{u}">{u}</a><script>location.replace({u!r}+location.hash)</script></body></html>')
