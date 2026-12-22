@@ -5,11 +5,11 @@ import os, subprocess, sys, tempfile, glob
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = HERE + '/media'; P = os.path.expanduser('~/Documents/Junbi-promo')
 GAME = os.path.expanduser('~/Documents/git/junbi')
-TAKE = P + '/2026-12-22-landing/rio_11/take.mp4'; A = P + '/2026-12-21-shorts/takes_4k/'; B = P + '/2026-12-28-shorts/takes_4k/'
-# the hero: Park Jin-woo's jumping spinning hook kick to Rafael Lima's head in Rio, 6 points (main f1e1fe44: the foot and the legs of 2026-12-22 fixed). The take, under the Unity lock:
-# -junbi-promo bout -junbi-hero rafael -junbi-stage 3 -junbi-arena BrRio -junbi-seed 11 -junbi-round 25 -junbi-diff 2 -junbi-nogear -junbi-nohogu -junbi-promo-size 3840x2160 -junbi-promo-parts 54.4-57.4
-# 47 frames, as replay.js expects: the contact (38) is number 24, the still picture (39) number 25; then the held frames are thinned out and every second one is kept, for the game slows down there
-KEEP = list(range(14, 40)) + [42, 45] + list(range(48, 85, 2)); HIT, POSTER = 38, 39
+TAKE = P + '/2026-12-22-landing/rio_12/take.mp4'; A = P + '/2026-12-21-shorts/takes_4k/'; B = P + '/2026-12-28-shorts/takes_4k/'
+# the hero: Park Jin-woo's jumping spinning hook kick to Rafael Lima's head in Rio, 6 points (game branch claude/aim-foot: the kick's foot in line with the shin). The take, under the Unity lock:
+# -junbi-promo bout -junbi-hero rafael -junbi-stage 3 -junbi-arena BrRio -junbi-seed 12 -junbi-round 25 -junbi-diff 2 -junbi-nogear -junbi-nohogu -junbi-promo-size 3840x2160 -junbi-promo-parts 24.7-27.4
+# 47 frames, as replay.js expects: the contact (26) is number 24, the still picture (27) number 25; then the held frames are thinned out and every second one is kept, for the game slows down there
+KEEP = list(range(2, 28)) + [30, 33] + list(range(36, 73, 2)); HIT, POSTER = 26, 27
 # the game's beach is lime: sand back to gold, the doboks back to white
 GRADE = 'colorbalance=rm=-0.02:bm=-0.01:rh=-0.04:bh=-0.03,eq=contrast=1.10:gamma=0.98,unsharp=5:5:0.6,selectivecolor=yellows=-0.35 0.12 -0.12 0:greens=0 0.1 0 0,colorbalance=rh=0.02:gh=-0.01:bh=0.03,eq=saturation=1.05'
 # x offset, width of the phone's 5:4 crop in the 3840 x 2160 frame
