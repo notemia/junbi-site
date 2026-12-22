@@ -5,11 +5,13 @@ import os, subprocess, sys, tempfile, glob
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = HERE + '/media'; P = os.path.expanduser('~/Documents/Junbi-promo')
 GAME = os.path.expanduser('~/Documents/git/junbi')
-TRAILER = P + '/2026-12-10-youtube/junbi_trailer_en_4k.mp4'; A = P + '/2026-12-21-shorts/takes_4k/'; B = P + '/2026-12-28-shorts/takes_4k/'
-# the hero: the first shot of the trailer (Rio, Park Jin-woo's turning kick to Rafael Lima's head), frames 6-54 without the two white flashes of the contact
-FIRST, LAST, FLASH, POSTER = 6, 54, (30, 31), 33
-# the trailer's grade turns the beach lime: sand back to gold, the doboks back to white
-WARM = 'selectivecolor=yellows=-0.35 0.12 -0.12 0:greens=0 0.1 0 0,colorbalance=rh=0.02:gh=-0.01:bh=0.03,eq=saturation=1.05'
+TAKE = P + '/2026-12-22-landing/rio_11/take.mp4'; A = P + '/2026-12-21-shorts/takes_4k/'; B = P + '/2026-12-28-shorts/takes_4k/'
+# the hero: Park Jin-woo's jumping spinning hook kick to Rafael Lima's head in Rio, 6 points (main f1e1fe44: the foot and the legs of 2026-12-22 fixed). The take, under the Unity lock:
+# -junbi-promo bout -junbi-hero rafael -junbi-stage 3 -junbi-arena BrRio -junbi-seed 11 -junbi-round 25 -junbi-diff 2 -junbi-nogear -junbi-nohogu -junbi-promo-size 3840x2160 -junbi-promo-parts 54.4-57.4
+# 47 frames, as replay.js expects: the contact (38) is number 24, the still picture (39) number 25; then the held frames are thinned out and every second one is kept, for the game slows down there
+KEEP = list(range(14, 40)) + [42, 45] + list(range(48, 85, 2)); HIT, POSTER = 38, 39
+# the game's beach is lime: sand back to gold, the doboks back to white
+GRADE = 'colorbalance=rm=-0.02:bm=-0.01:rh=-0.04:bh=-0.03,eq=contrast=1.10:gamma=0.98,unsharp=5:5:0.6,selectivecolor=yellows=-0.35 0.12 -0.12 0:greens=0 0.1 0 0,colorbalance=rh=0.02:gh=-0.01:bh=0.03,eq=saturation=1.05'
 # x offset, width of the phone's 5:4 crop in the 3840 x 2160 frame
 PHONE = (500, 2700)
 # name: take, second, top of the crop (px of 3840), height of the crop (2160 px wide)
@@ -24,16 +26,16 @@ def save(im, name, size, q=(50, 72)):
     print(name, size, os.path.getsize(f'{OUT}/{name}.avif') // 1024, 'KB avif', os.path.getsize(f'{OUT}/{name}.webp') // 1024, 'KB webp')
 def hero():
     with tempfile.TemporaryDirectory() as t:
-        ff('-i', TRAILER, '-vf', WARM, '-frames:v', LAST, '-start_number', 1, f'{t}/a%03d.png')
-        keep = [n for n in range(FIRST, LAST + 1) if n not in FLASH]
-        for i, n in enumerate(keep): os.rename(f'{t}/a{n:03d}.png', f'{t}/k{i:03d}.png')
-        im = Image.open(f'{t}/k{keep.index(POSTER):03d}.png').convert('RGB'); x, w = PHONE
+        pick = '+'.join(f'eq(n,{n})' for n in KEEP)
+        ff('-i', TAKE, '-vf', f"select='{pick}',{GRADE},scale=1920:-1:flags=lanczos", '-fps_mode', 'passthrough', '-start_number', 0, f'{t}/k%03d.png')
+        ff('-i', TAKE, '-vf', f"select='eq(n,{POSTER})',{GRADE}", '-frames:v', 1, f'{t}/poster.png')
+        im = Image.open(f'{t}/poster.png').convert('RGB'); x, w = PHONE
         save(im, 'hero', (1920, 1080), (58, 78)); save(im.crop((x, 0, x + w, 2160)), 'hero-s', (1200, 960), (54, 74))
         im.crop((0, 72, 3840, 2088)).resize((1200, 630), Image.LANCZOS).save(f'{OUT}/og.jpg', quality=84, optimize=True, progressive=True)
         # every third frame is a key frame: dragging the replay back and forth has to be instant
-        for name, vf, crf in (('hero', 'scale=1600:900:flags=lanczos', 27), ('hero-s', f'crop={w}:2160:{x}:0,scale=1000:800:flags=lanczos', 28)):
+        for name, vf, crf in (('hero', 'scale=1600:900:flags=lanczos', 27), ('hero-s', f'crop={w // 2}:1080:{x // 2}:0,scale=1000:800:flags=lanczos', 28)):
             ff('-framerate', 30, '-i', f'{t}/k%03d.png', '-vf', vf + ',format=yuv420p', '-c:v', 'libx264', '-preset', 'veryslow', '-crf', crf, '-g', 3, '-bf', 0, '-movflags', '+faststart', '-an', f'{OUT}/{name}.mp4')
-            print(name + '.mp4', os.path.getsize(f'{OUT}/{name}.mp4') // 1024, 'KB', len(keep), 'frames, contact at', sum(1 for n in keep if n < FLASH[0]))
+            print(name + '.mp4', os.path.getsize(f'{OUT}/{name}.mp4') // 1024, 'KB', len(KEEP), 'frames, contact at', KEEP.index(HIT))
 def places():
     with tempfile.TemporaryDirectory() as t:
         for name, (take, sec, top, h) in PLACES.items():
