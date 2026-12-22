@@ -1,0 +1,2198 @@
+{
+ "en": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "Korea",
+    "bio": "The fastest on the mat: a head kick, and the back kick is already coming.",
+    "sig": "head kick, back kick",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "Sweden",
+    "bio": "179 cm of calm: keeps everyone at the end of her front leg.",
+    "sig": "front leg three times",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "Spain",
+    "bio": "Counter-attacker: reads you and answers with a turning kick.",
+    "sig": "roundhouse, tornado",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "France",
+    "bio": "The longest legs in the draw and an explosive dwi chagi.",
+    "sig": "jumping back kick, then a roundhouse to the head",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "Mexico",
+    "bio": "Fire and pressure: two roundhouses without putting the foot down, then an axe kick.",
+    "sig": "two roundhouses, axe kick",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "Korea",
+    "bio": "The reigning champion: the best of everything.",
+    "sig": "front leg twice, spinning hook",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "Russia",
+    "bio": "The Compass: 190 cm and a front-leg cut kick.",
+    "sig": "flying side kick, head kick",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "Brazil",
+    "bio": "The Trap: waits for your mistake and punishes with dwi chagi.",
+    "sig": "punch, back kick",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "Turkey",
+    "bio": "The Whirlwind: a head kick and straight into a full 360 turn.",
+    "sig": "roundhouse, 360 roundhouse",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "USA",
+    "bio": "188 cm: a long leg finds the range to the head, then the spinning hook.",
+    "sig": "probe, head kick, spinning hook",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "Jeju · Cheonjiyeon Falls",
+   "paris": "Paris, France",
+   "chichen": "Yucatán · Chichén Itzá",
+   "hanok": "Hanok, Korea",
+   "istanbul": "Istanbul · the Bosphorus at sunset",
+   "beijing": "Beijing, China"
+  },
+  "belts": {
+   "white": "White belt",
+   "yellow": "Yellow belt",
+   "green": "Green belt",
+   "blue": "Blue belt",
+   "red": "Red belt",
+   "black": "Black belt"
+  },
+  "opens": {
+   "yellow": "The axe kick, the hook and the back kick",
+   "blue": "The spinning hook and the tornado kick",
+   "red": "The jumping kicks",
+   "black": "The 360 and the jumping spinning hook"
+  },
+  "exam": "Taegeuk poomsae, a bout and board breaking. Dan exams in Seoul.",
+  "buy": "One purchase, yours for good. No subscription, no ads.",
+  "sig": "Signature",
+  "score": "Punch to the trunk 1, kick to the trunk 2, head 3, turning kicks 4 and 6.",
+  "arenas": "17 arenas: Rome, Paris, Beijing, Korea, Baikal and more",
+  "ten": "10 fighters from 9 countries, each with a signature move"
+ },
+ "ru": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Ким Юна",
+    "country": "Корея",
+    "bio": "Самая быстрая на ковре: удар в голову — и сразу двит чаги.",
+    "sig": "в голову и удар назад",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Астрид Линдквист",
+    "country": "Швеция",
+    "bio": "179 см хладнокровия: держит всех на передней ноге.",
+    "sig": "тройной передней",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Лусия Морено",
+    "country": "Испания",
+    "bio": "Контратака: читает соперника и отвечает с разворота.",
+    "sig": "круговой и торнадо",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Камий Лоран",
+    "country": "Франция",
+    "bio": "Самые длинные ноги турнира и взрывной двит чаги.",
+    "sig": "назад в прыжке и круговой в голову",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Валерия Риос",
+    "country": "Мексика",
+    "bio": "Огонь и давление: два доллё подряд, не ставя ногу, и нерё сверху.",
+    "sig": "два круговых и сверху",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Пак Джин-у",
+    "country": "Корея",
+    "bio": "Действующий чемпион: всё лучшее сразу.",
+    "sig": "два передней и вертушка",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Глеб Орлов",
+    "country": "Россия",
+    "bio": "Циркуль: 190 см и ёп передней ногой.",
+    "sig": "боковой в прыжке и в голову",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Рафаэл Лима",
+    "country": "Бразилия",
+    "bio": "Капкан: ждёт ошибки и наказывает двит чаги.",
+    "sig": "рука и удар назад",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Керем Йылдыз",
+    "country": "Турция",
+    "bio": "Вихрь: круговой в голову и сразу оборот на 360°.",
+    "sig": "круговой и круговой 360°",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Маркус Рид",
+    "country": "США",
+    "bio": "188 см: длинная нога меряет дистанцию до головы, потом вертушка.",
+    "sig": "проба, в голову и вертушка",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "Чеджу · водопад Чхонджиён",
+   "paris": "Париж, Франция",
+   "chichen": "Юкатан · Чичен-Ица",
+   "hanok": "Ханок, Корея",
+   "istanbul": "Стамбул · Босфор на закате",
+   "beijing": "Пекин, Китай"
+  },
+  "belts": {
+   "white": "Белый пояс",
+   "yellow": "Жёлтый пояс",
+   "green": "Зелёный пояс",
+   "blue": "Синий пояс",
+   "red": "Красный пояс",
+   "black": "Чёрный пояс"
+  },
+  "opens": {
+   "yellow": "Топор, крюк и удар назад",
+   "blue": "Вертушка в голову и торнадо",
+   "red": "В прыжке",
+   "black": "С оборотом 360° и вертушка в прыжке"
+  },
+  "exam": "Пхумсэ Тэгук, бой и разбивание досок. Даны — в Сеуле.",
+  "buy": "Одна покупка навсегда. Без подписки и рекламы.",
+  "sig": "Коронка",
+  "score": "Рука в корпус — 1, нога в корпус — 2, в голову — 3, с разворотом — 4 и 6.",
+  "arenas": "17 арен: Рим, Париж, Пекин, Корея, Байкал и другие",
+  "ten": "10 бойцов из 9 стран, у каждого свой коронный удар"
+ },
+ "fr": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "Corée",
+    "bio": "La plus rapide du tapis : un coup de pied à la tête, et le dwi chagi arrive déjà.",
+    "sig": "coup de pied à la tête, coup de pied arrière",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "Suède",
+    "bio": "179 cm de sang-froid : garde tout le monde au bout de sa jambe avant.",
+    "sig": "jambe avant trois fois",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "Espagne",
+    "bio": "Contre-attaquante : lit l’adversaire et répond par un coup de pied tournant.",
+    "sig": "coup de pied circulaire, tornade",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "France",
+    "bio": "Les jambes les plus longues du tableau et un dwi chagi explosif.",
+    "sig": "coup de pied arrière en saut, puis circulaire à la tête",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "Mexique",
+    "bio": "Feu et pression : deux coups de pied circulaires sans reposer la jambe, puis un coup de hache.",
+    "sig": "deux coups de pied circulaires, coup de hache",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "Corée",
+    "bio": "Le champion en titre : le meilleur en tout.",
+    "sig": "jambe avant deux fois, crochet tournant",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "Russie",
+    "bio": "Le Compas : 190 cm et un yeop chagi de la jambe avant.",
+    "sig": "coup de pied latéral sauté, coup de pied à la tête",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "Brésil",
+    "bio": "Le Piège : attend votre erreur et punit d’un dwi chagi.",
+    "sig": "coup de poing, coup de pied arrière",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "Turquie",
+    "bio": "Le Tourbillon : un coup de pied à la tête, aussitôt suivi d’un tour complet à 360°.",
+    "sig": "coup de pied circulaire, circulaire à 360°",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "États-Unis",
+    "bio": "188 cm : la longue jambe jauge la tête, puis vient le crochet tournant.",
+    "sig": "approche, coup de pied à la tête, crochet tournant",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "Jeju · chutes de Cheonjiyeon",
+   "paris": "Paris, France",
+   "chichen": "Yucatán · Chichén Itzá",
+   "hanok": "Hanok, Corée",
+   "istanbul": "Istanbul · le Bosphore au coucher du soleil",
+   "beijing": "Pékin, Chine"
+  },
+  "belts": {
+   "white": "Ceinture blanche",
+   "yellow": "Ceinture jaune",
+   "green": "Ceinture verte",
+   "blue": "Ceinture bleue",
+   "red": "Ceinture rouge",
+   "black": "Ceinture noire"
+  },
+  "opens": {
+   "yellow": "Le coup de hache, le crochet et le coup de pied arrière",
+   "blue": "Le crochet tournant et le coup de pied tornade",
+   "red": "Les coups sautés",
+   "black": "Le 360° et le crochet tournant sauté"
+  },
+  "exam": "Poomsae Taegeuk, combat et casse de planches. Examens de dan à Séoul.",
+  "buy": "Un seul achat, pour toujours. Sans abonnement ni publicité.",
+  "sig": "Coup signature",
+  "score": "Poing au tronc 1, pied au tronc 2, à la tête 3, coups tournants 4 et 6.",
+  "arenas": "17 arènes : Rome, Paris, Pékin, la Corée, le Baïkal et d’autres",
+  "ten": "10 combattants de 9 pays, chacun avec son coup signature"
+ },
+ "de": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "Korea",
+    "bio": "Die Schnellste auf der Matte: ein Kopftritt, und der Dwi Chagi ist schon unterwegs.",
+    "sig": "Kopftritt, Rückwärtstritt",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "Schweden",
+    "bio": "179 cm Gelassenheit: hält alle mit dem Vorderbein auf Abstand.",
+    "sig": "Vorderbein dreimal",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "Spanien",
+    "bio": "Konterkämpferin: liest dich und antwortet mit einem Drehtritt.",
+    "sig": "Kreistritt, Tornado",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "Frankreich",
+    "bio": "Die längsten Beine im Feld und ein explosiver Dwi Chagi.",
+    "sig": "Rückwärtstritt im Sprung, dann Kreistritt zum Kopf",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "Mexiko",
+    "bio": "Feuer und Druck: zwei Kreistritte, ohne das Bein abzusetzen, dann ein Axttritt.",
+    "sig": "zwei Kreistritte, Axttritt",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "Korea",
+    "bio": "Der amtierende Champion: von allem das Beste.",
+    "sig": "Vorderbein zweimal, Drehhaken",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "Russland",
+    "bio": "Der Zirkel: 190 cm und ein Yeop Chagi mit dem Vorderbein.",
+    "sig": "fliegender Seitwärtstritt, Kopftritt",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "Brasilien",
+    "bio": "Die Falle: wartet auf deinen Fehler und bestraft mit Dwi Chagi.",
+    "sig": "Fauststoß, Rückwärtstritt",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "Türkei",
+    "bio": "Der Wirbelwind: ein Kopftritt und gleich eine volle 360°-Drehung.",
+    "sig": "Kreistritt, 360°-Kreistritt",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "USA",
+    "bio": "188 cm: Das lange Bein tastet sich zum Kopf vor, dann kommt der Drehhaken.",
+    "sig": "Abtasten, Kopftritt, Drehhaken",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "Jeju · Cheonjiyeon-Wasserfall",
+   "paris": "Paris, Frankreich",
+   "chichen": "Yucatán · Chichén Itzá",
+   "hanok": "Hanok, Korea",
+   "istanbul": "Istanbul · der Bosporus bei Sonnenuntergang",
+   "beijing": "Peking, China"
+  },
+  "belts": {
+   "white": "Weißer Gürtel",
+   "yellow": "Gelber Gürtel",
+   "green": "Grüner Gürtel",
+   "blue": "Blauer Gürtel",
+   "red": "Roter Gürtel",
+   "black": "Schwarzer Gürtel"
+  },
+  "opens": {
+   "yellow": "Axttritt, Haken und Rückwärtstritt",
+   "blue": "Drehhaken und Tornado-Tritt",
+   "red": "Sprungtritte",
+   "black": "Der 360er und der Drehhaken im Sprung"
+  },
+  "exam": "Taegeuk-Poomsae, Kampf und Bruchtest. Dan-Prüfungen in Seoul.",
+  "buy": "Einmal kaufen, für immer. Kein Abo, keine Werbung.",
+  "sig": "Spezialtechnik",
+  "score": "Faust zum Rumpf 1, Tritt zum Rumpf 2, zum Kopf 3, mit Drehung 4 und 6.",
+  "arenas": "17 Arenen: Rom, Paris, Peking, Korea, Baikal und mehr",
+  "ten": "10 Kämpfer aus 9 Ländern, jeder mit seiner Spezialtechnik"
+ },
+ "es": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "Corea",
+    "bio": "La más rápida del tatami: patada a la cabeza y, sin pausa, el dwi chagi.",
+    "sig": "patada a la cabeza, patada hacia atrás",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "Suecia",
+    "bio": "179 cm de sangre fría: mantiene a todos en la punta de su pierna adelantada.",
+    "sig": "pierna delantera tres veces",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "España",
+    "bio": "Contraatacante: te lee y responde con una patada de giro.",
+    "sig": "patada circular, tornado",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "Francia",
+    "bio": "Las piernas más largas del cuadro y un dwi chagi explosivo.",
+    "sig": "patada hacia atrás en salto y luego circular a la cabeza",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "México",
+    "bio": "Fuego y presión: dos patadas circulares sin apoyar la pierna y luego una patada de hacha.",
+    "sig": "dos patadas circulares, patada de hacha",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "Corea",
+    "bio": "El vigente campeón: lo tiene todo.",
+    "sig": "pierna delantera dos veces, gancho giratorio",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "Rusia",
+    "bio": "El Compás: 190 cm y un yeop chagi de pierna delantera.",
+    "sig": "patada lateral voladora, patada a la cabeza",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "Brasil",
+    "bio": "La Trampa: espera tu error y castiga con dwi chagi.",
+    "sig": "puñetazo, patada hacia atrás",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "Turquía",
+    "bio": "El Torbellino: una patada a la cabeza y directo a un giro completo de 360°.",
+    "sig": "patada circular, circular de 360°",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "EE. UU.",
+    "bio": "188 cm: la pierna larga mide la distancia a la cabeza y luego llega el gancho giratorio.",
+    "sig": "un tanteo, una patada a la cabeza y gancho giratorio",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "Jeju · cascada de Cheonjiyeon",
+   "paris": "París, Francia",
+   "chichen": "Yucatán · Chichén Itzá",
+   "hanok": "Hanok, Corea",
+   "istanbul": "Estambul · el Bósforo al atardecer",
+   "beijing": "Pekín, China"
+  },
+  "belts": {
+   "white": "Cinturón blanco",
+   "yellow": "Cinturón amarillo",
+   "green": "Cinturón verde",
+   "blue": "Cinturón azul",
+   "red": "Cinturón rojo",
+   "black": "Cinturón negro"
+  },
+  "opens": {
+   "yellow": "La de hacha, el gancho y la patada hacia atrás",
+   "blue": "El gancho giratorio y la patada tornado",
+   "red": "En salto",
+   "black": "Con giro de 360° y el gancho giratorio en salto"
+  },
+  "exam": "Poomsae Taegeuk, combate y rompimiento de tablas. Los dan, en Seúl.",
+  "buy": "Una sola compra, para siempre. Sin suscripción ni anuncios.",
+  "sig": "Especialidad",
+  "score": "Puño al tronco 1, patada al tronco 2, a la cabeza 3, con giro 4 y 6.",
+  "arenas": "17 arenas: Roma, París, Pekín, Corea, el Baikal y más",
+  "ten": "10 luchadores de 9 países, cada uno con su especialidad"
+ },
+ "es-mx": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "Corea",
+    "bio": "La más rápida del tatami: patada a la cabeza y, sin pausa, el dwi chagi.",
+    "sig": "patada a la cabeza, patada hacia atrás",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "Suecia",
+    "bio": "179 cm de sangre fría: mantiene a todos en la punta de su pierna adelantada.",
+    "sig": "pierna delantera tres veces",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "España",
+    "bio": "Contraatacante: te lee y responde con una patada de giro.",
+    "sig": "patada circular, tornado",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "Francia",
+    "bio": "Las piernas más largas del cuadro y un dwi chagi explosivo.",
+    "sig": "patada hacia atrás en salto y luego circular a la cabeza",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "México",
+    "bio": "Fuego y presión: dos patadas circulares sin apoyar la pierna y luego una patada de hacha.",
+    "sig": "dos patadas circulares, patada de hacha",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "Corea",
+    "bio": "El vigente campeón: lo tiene todo.",
+    "sig": "pierna delantera dos veces, gancho giratorio",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "Rusia",
+    "bio": "El Compás: 190 cm y un yeop chagi de pierna delantera.",
+    "sig": "patada lateral voladora, patada a la cabeza",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "Brasil",
+    "bio": "La Trampa: espera tu error y castiga con dwi chagi.",
+    "sig": "puñetazo, patada hacia atrás",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "Turquía",
+    "bio": "El Torbellino: una patada a la cabeza y directo a un giro completo de 360°.",
+    "sig": "patada circular, circular de 360°",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "EUA",
+    "bio": "188 cm: la pierna larga mide la distancia a la cabeza y luego llega el gancho giratorio.",
+    "sig": "un tanteo, una patada a la cabeza y gancho giratorio",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "Jeju · cascada de Cheonjiyeon",
+   "paris": "París, Francia",
+   "chichen": "Yucatán · Chichén Itzá",
+   "hanok": "Hanok, Corea",
+   "istanbul": "Estambul · el Bósforo al atardecer",
+   "beijing": "Pekín, China"
+  },
+  "belts": {
+   "white": "Cinturón blanco",
+   "yellow": "Cinturón amarillo",
+   "green": "Cinturón verde",
+   "blue": "Cinturón azul",
+   "red": "Cinturón rojo",
+   "black": "Cinturón negro"
+  },
+  "opens": {
+   "yellow": "La de hacha, el gancho y la patada hacia atrás",
+   "blue": "El gancho giratorio y la patada tornado",
+   "red": "En salto",
+   "black": "Con giro de 360° y el gancho giratorio en salto"
+  },
+  "exam": "Poomsae Taegeuk, combate y rompimiento de tablas. Los dan, en Seúl.",
+  "buy": "Una sola compra, para siempre. Sin suscripción ni anuncios.",
+  "sig": "Especialidad",
+  "score": "Puño al tronco 1, patada al tronco 2, a la cabeza 3, con giro 4 y 6.",
+  "arenas": "17 arenas: Roma, París, Pekín, Corea, el Baikal y más",
+  "ten": "10 luchadores de 9 países, cada uno con su especialidad"
+ },
+ "pt-br": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "Coreia",
+    "bio": "A mais rápida do tatame: um chute na cabeça e o dwi chagi já vem a caminho.",
+    "sig": "chute na cabeça, chute para trás",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "Suécia",
+    "bio": "179 cm de calma: mantém todo mundo na ponta da perna da frente.",
+    "sig": "perna da frente três vezes",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "Espanha",
+    "bio": "Contra-atacante: lê você e responde com um chute giratório.",
+    "sig": "chute circular, tornado",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "França",
+    "bio": "As pernas mais longas da chave e um dwi chagi explosivo.",
+    "sig": "chute para trás no salto e depois circular na cabeça",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "México",
+    "bio": "Fogo e pressão: dois chutes circulares sem apoiar a perna e depois um chute machado.",
+    "sig": "dois chutes circulares, chute machado",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "Coreia",
+    "bio": "O atual campeão: o melhor em tudo.",
+    "sig": "perna da frente duas vezes, gancho giratório",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "Rússia",
+    "bio": "O Compasso: 190 cm e um yeop chagi de perna da frente.",
+    "sig": "chute lateral voador, chute na cabeça",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "Brasil",
+    "bio": "A Armadilha: espera o seu erro e pune com dwi chagi.",
+    "sig": "soco, chute para trás",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "Turquia",
+    "bio": "O Redemoinho: um chute na cabeça e direto num giro completo de 360°.",
+    "sig": "chute circular, circular de 360°",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "EUA",
+    "bio": "188 cm: a perna longa mede a distância até a cabeça e depois vem o gancho giratório.",
+    "sig": "uma sondagem, um chute na cabeça e um gancho giratório",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "Jeju · cachoeira de Cheonjiyeon",
+   "paris": "Paris, França",
+   "chichen": "Iucatã · Chichén Itzá",
+   "hanok": "Hanok, Coreia",
+   "istanbul": "Istambul · o Bósforo ao pôr do sol",
+   "beijing": "Pequim, China"
+  },
+  "belts": {
+   "white": "Faixa branca",
+   "yellow": "Faixa amarela",
+   "green": "Faixa verde",
+   "blue": "Faixa azul",
+   "red": "Faixa vermelha",
+   "black": "Faixa preta"
+  },
+  "opens": {
+   "yellow": "O chute machado, o gancho e o chute para trás",
+   "blue": "O gancho giratório e o chute tornado",
+   "red": "Os chutes com salto",
+   "black": "O 360° e o gancho giratório com salto"
+  },
+  "exam": "Poomsae Taegeuk, luta e quebramento de tábuas. Os dans são em Seul.",
+  "buy": "Compra única, para sempre. Sem assinatura e sem anúncios.",
+  "sig": "Golpe especial",
+  "score": "Soco no tronco 1, chute no tronco 2, na cabeça 3, com giro 4 e 6.",
+  "arenas": "17 arenas: Roma, Paris, Pequim, Coreia, Baikal e mais",
+  "ten": "10 lutadores de 9 países, cada um com seu golpe especial"
+ },
+ "pl": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "Korea",
+    "bio": "Najszybsza na macie: kopnięcie w głowę, a dwi chagi już w drodze.",
+    "sig": "kopnięcie w głowę, kopnięcie w tył",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "Szwecja",
+    "bio": "179 cm spokoju: trzyma wszystkich na dystans przednią nogą.",
+    "sig": "przednia noga trzy razy",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "Hiszpania",
+    "bio": "Kontrująca: czyta cię i odpowiada kopnięciem z obrotu.",
+    "sig": "kopnięcie okrężne, tornado",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "Francja",
+    "bio": "Najdłuższe nogi w drabince i wybuchowy dwi chagi.",
+    "sig": "kopnięcie w tył w wyskoku, potem okrężne w głowę",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "Meksyk",
+    "bio": "Ogień i napór: dwa kopnięcia okrężne bez odstawienia nogi, potem kopnięcie z góry.",
+    "sig": "dwa kopnięcia okrężne, kopnięcie z góry",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "Korea",
+    "bio": "Obecny mistrz: najlepszy we wszystkim.",
+    "sig": "przednia noga dwa razy, hak z obrotu",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "Rosja",
+    "bio": "Cyrkiel: 190 cm i yeop chagi przednią nogą.",
+    "sig": "boczne kopnięcie w wyskoku, kopnięcie w głowę",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "Brazylia",
+    "bio": "Pułapka: czeka na twój błąd i karze dwi chagi.",
+    "sig": "cios ręką, kopnięcie w tył",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "Turcja",
+    "bio": "Wir: kopnięcie w głowę i od razu pełny obrót o 360°.",
+    "sig": "kopnięcie okrężne, okrężne 360°",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "USA",
+    "bio": "188 cm: długa noga mierzy dystans do głowy, potem hak z obrotu.",
+    "sig": "sondowanie, kopnięcie w głowę, hak z obrotu",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "Czedżu · wodospad Cheonjiyeon",
+   "paris": "Paryż, Francja",
+   "chichen": "Jukatan · Chichén Itzá",
+   "hanok": "Hanok, Korea",
+   "istanbul": "Stambuł · Bosfor o zachodzie słońca",
+   "beijing": "Pekin, Chiny"
+  },
+  "belts": {
+   "white": "Biały pas",
+   "yellow": "Żółty pas",
+   "green": "Zielony pas",
+   "blue": "Niebieski pas",
+   "red": "Czerwony pas",
+   "black": "Czarny pas"
+  },
+  "opens": {
+   "yellow": "Z góry, hak i w tył",
+   "blue": "Hak z obrotu i tornado",
+   "red": "W wyskoku",
+   "black": "Z obrotem 360° i hak z obrotu w wyskoku"
+  },
+  "exam": "Poomsae Taegeuk, walka i rozbijanie desek. Egzaminy na dany – w Seulu.",
+  "buy": "Jeden zakup na zawsze. Bez subskrypcji i reklam.",
+  "sig": "Koronny cios",
+  "score": "Cios ręką w tułów 1, kopnięcie w tułów 2, w głowę 3, z obrotu 4 i 6.",
+  "arenas": "17 aren: Rzym, Paryż, Pekin, Korea, Bajkał i inne",
+  "ten": "10 zawodników z 9 krajów, każdy ze swoim koronnym ciosem"
+ },
+ "tr": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "Kore",
+    "bio": "Minderin en hızlısı: kafaya tekme ve dwi chagi hemen arkasından gelir.",
+    "sig": "kafaya tekme, geri tekme",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "İsveç",
+    "bio": "179 cm soğukkanlılık: herkesi ön bacağının ucunda tutar.",
+    "sig": "ön bacakla üç kez",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "İspanya",
+    "bio": "Kontracı: seni okur ve dönüşlü tekmeyle karşılık verir.",
+    "sig": "yuvarlak tekme, tornado",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "Fransa",
+    "bio": "Turnuvanın en uzun bacakları ve patlayıcı bir dwi chagi.",
+    "sig": "sıçrayarak geri tekme, ardından kafaya yuvarlak tekme",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "Meksika",
+    "bio": "Ateş ve baskı: ayağını yere koymadan iki yuvarlak tekme, ardından balta tekme.",
+    "sig": "iki yuvarlak tekme, balta tekme",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "Kore",
+    "bio": "Mevcut şampiyon: her şeyin en iyisi.",
+    "sig": "ön bacakla iki kez, dönüşlü çengel",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "Rusya",
+    "bio": "Pergel: 190 cm boy ve ön bacakla yeop chagi.",
+    "sig": "uçan yan tekme, kafaya tekme",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "Brezilya",
+    "bio": "Tuzak: hatanı bekler ve dwi chagi ile cezalandırır.",
+    "sig": "yumruk, geri tekme",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "Türkiye",
+    "bio": "Kasırga: kafaya yuvarlak tekme ve hemen ardından tam 360° dönüş.",
+    "sig": "yuvarlak tekme, 360° yuvarlak tekme",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "ABD",
+    "bio": "188 cm: uzun bacak kafaya mesafeyi ölçer, sonra dönüşlü çengel gelir.",
+    "sig": "yoklama, kafaya tekme, dönüşlü çengel",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "Jeju · Cheonjiyeon Şelalesi",
+   "paris": "Paris, Fransa",
+   "chichen": "Yucatán · Chichén Itzá",
+   "hanok": "Hanok, Kore",
+   "istanbul": "İstanbul · gün batımında Boğaz",
+   "beijing": "Pekin, Çin"
+  },
+  "belts": {
+   "white": "Beyaz kuşak",
+   "yellow": "Sarı kuşak",
+   "green": "Yeşil kuşak",
+   "blue": "Mavi kuşak",
+   "red": "Kırmızı kuşak",
+   "black": "Siyah kuşak"
+  },
+  "opens": {
+   "yellow": "Balta tekme, çengel ve geri tekme",
+   "blue": "Dönüşlü çengel ve tornado tekme",
+   "red": "Sıçramalı tekmeler",
+   "black": "360° dönüş ve sıçramalı dönüşlü çengel"
+  },
+  "exam": "Taegeuk poomsae, maç ve tahta kırma. Dan sınavları Seul'de.",
+  "buy": "Tek seferlik satın alma, sonsuza dek senin. Abonelik yok, reklam yok.",
+  "sig": "İmza hareketi",
+  "score": "Gövdeye yumruk 1, gövdeye tekme 2, kafaya 3, dönerek 4 ve 6.",
+  "arenas": "17 arena: Roma, Paris, Pekin, Kore, Baykal ve fazlası",
+  "ten": "10 dövüşçü, 9 ülke, her birinin kendi imza hareketi"
+ },
+ "ar": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "كيم يونا",
+    "country": "كوريا",
+    "bio": "الأسرع على البساط: ركلة إلى الرأس ثم «دوي شاغي» على الفور.",
+    "sig": "ركلة إلى الرأس، ركلة خلفية",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "أستريد ليندكفيست",
+    "country": "السويد",
+    "bio": "179 سم من الهدوء: تُبقي الجميع عند طرف ساقها الأمامية.",
+    "sig": "الساق الأمامية ثلاث مرات",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "لوسيا مورينو",
+    "country": "إسبانيا",
+    "bio": "مقاتلة الهجوم المضاد: تقرأك وتردّ بركلة دوّارة.",
+    "sig": "ركلة دائرية، ركلة الإعصار",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "كاميل لوران",
+    "country": "فرنسا",
+    "bio": "أطول ساقين في البطولة و«دوي شاغي» انفجاري.",
+    "sig": "ركلة خلفية بالقفز ثم ركلة دائرية إلى الرأس",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "فاليريا ريوس",
+    "country": "المكسيك",
+    "bio": "نار وضغط: ركلتان دائريتان دون إنزال القدم، ثم ركلة الفأس.",
+    "sig": "ركلتان دائريتان، ركلة الفأس",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "بارك جين-وو",
+    "country": "كوريا",
+    "bio": "حامل اللقب: الأفضل في كل شيء.",
+    "sig": "الساق الأمامية مرتين، ركلة خطّافية دوّارة",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "غليب أورلوف",
+    "country": "روسيا",
+    "bio": "الفرجار: 190 سم و«يوب شاغي» بالساق الأمامية.",
+    "sig": "ركلة جانبية طائرة، ركلة إلى الرأس",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "رافائيل ليما",
+    "country": "البرازيل",
+    "bio": "الفخّ: ينتظر خطأك ويعاقب بـ«دوي شاغي».",
+    "sig": "لكمة، ركلة خلفية",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "كيريم يلدز",
+    "country": "تركيا",
+    "bio": "الدوّامة: ركلة إلى الرأس ثم دورة كاملة 360° مباشرة.",
+    "sig": "ركلة دائرية، ركلة دائرية 360°",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "ماركوس ريد",
+    "country": "الولايات المتحدة",
+    "bio": "188 سم: الساق الطويلة تقيس مسافة الرأس ثم تأتي الركلة الخطّافية الدوّارة.",
+    "sig": "جسّ مسافة، ركلة إلى الرأس، ركلة خطّافية دوّارة",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "جيجو · شلالات تشونجييون",
+   "paris": "باريس، فرنسا",
+   "chichen": "يوكاتان · تشيتشن إيتزا",
+   "hanok": "هانوك، كوريا",
+   "istanbul": "إسطنبول · البوسفور عند الغروب",
+   "beijing": "بكين، الصين"
+  },
+  "belts": {
+   "white": "الحزام الأبيض",
+   "yellow": "الحزام الأصفر",
+   "green": "الحزام الأخضر",
+   "blue": "الحزام الأزرق",
+   "red": "الحزام الأحمر",
+   "black": "الحزام الأسود"
+  },
+  "opens": {
+   "yellow": "ركلة الفأس والركلة الخطّافية والركلة الخلفية",
+   "blue": "الركلة الخطّافية الدوّارة وركلة الإعصار",
+   "red": "الركلات القافزة",
+   "black": "ركلة 360° والركلة الخطّافية الدوّارة القافزة"
+  },
+  "exam": "بومسي تايغوك ونزال وكسر الألواح. واختبارات الدان في سيول.",
+  "buy": "شراء لمرة واحدة، واللعبة لك إلى الأبد. بلا اشتراك ولا إعلانات.",
+  "sig": "الضربة المميّزة",
+  "score": "اللكمة إلى الجذع نقطة، والركلة إلى الجذع نقطتان، وإلى الرأس 3، وبالدوران 4 و6.",
+  "arenas": "17 ساحة: روما، باريس، بكين، كوريا، بايكال وغيرها",
+  "ten": "10 مقاتلين من 9 دول، لكلٍّ ضربته المميّزة"
+ },
+ "ko": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "김유나",
+    "country": "한국",
+    "bio": "매트 위 최고 스피드: 머리 차기 뒤 곧바로 뒤차기.",
+    "sig": "머리 차기, 뒤차기",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "아스트리드 린드크비스트",
+    "country": "스웨덴",
+    "bio": "179cm의 침착함: 누구든 앞발 끝에 묶어 둡니다.",
+    "sig": "앞발 세 번",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "루시아 모레노",
+    "country": "스페인",
+    "bio": "카운터 파이터: 상대를 읽고 회전 발차기로 받아칩니다.",
+    "sig": "돌려차기, 돌개차기",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "카미유 로랑",
+    "country": "프랑스",
+    "bio": "대진에서 가장 긴 다리와 폭발적인 뒤차기.",
+    "sig": "뛰어 뒤차기 후 머리 돌려차기",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "발레리아 리오스",
+    "country": "멕시코",
+    "bio": "불꽃 같은 압박: 발을 내려놓지 않고 돌려차기 두 번, 이어서 내려차기.",
+    "sig": "돌려차기 두 번, 내려차기",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "박진우",
+    "country": "한국",
+    "bio": "현 챔피언: 모든 면에서 최고입니다.",
+    "sig": "앞발 두 번, 뒤후려차기",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "글렙 오를로프",
+    "country": "러시아",
+    "bio": "컴퍼스: 190cm의 키와 앞발 커트.",
+    "sig": "뛰어 옆차기, 머리 차기",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "하파엘 리마",
+    "country": "브라질",
+    "bio": "덫: 실수를 기다렸다가 뒤차기로 응징합니다.",
+    "sig": "지르기, 뒤차기",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "케렘 일디즈",
+    "country": "튀르키예",
+    "bio": "회오리: 머리 돌려차기에서 곧바로 360° 회전으로 이어집니다.",
+    "sig": "돌려차기, 360° 돌려차기",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "마커스 리드",
+    "country": "미국",
+    "bio": "188cm: 긴 다리로 머리까지 거리를 재고 뒤후려차기로 잇습니다.",
+    "sig": "거리 재기, 머리 차기, 뒤후려차기",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "제주 · 천지연 폭포",
+   "paris": "파리, 프랑스",
+   "chichen": "유카탄 · 치첸이트사",
+   "hanok": "한옥, 한국",
+   "istanbul": "이스탄불 · 해 질 녘의 보스포루스",
+   "beijing": "베이징, 중국"
+  },
+  "belts": {
+   "white": "흰띠",
+   "yellow": "노란띠",
+   "green": "초록띠",
+   "blue": "파란띠",
+   "red": "빨간띠",
+   "black": "검은띠"
+  },
+  "opens": {
+   "yellow": "내려차기, 후려차기, 뒤차기",
+   "blue": "뒤후려차기와 돌개차기",
+   "red": "뛰어차기",
+   "black": "360° 돌려차기와 뛰어 뒤후려차기"
+  },
+  "exam": "태극 품새, 겨루기, 격파. 단 심사는 서울에서!",
+  "buy": "한 번 구매로 영구 이용. 구독도 광고도 없습니다.",
+  "sig": "주특기",
+  "score": "주먹 몸통 1점, 발 몸통 2점, 머리 3점, 회전 기술 4점·6점.",
+  "arenas": "17개 경기장: 로마, 파리, 베이징, 한국, 바이칼 등",
+  "ten": "10명의 선수, 9개국, 각자의 주특기"
+ },
+ "zh-hans": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "金有娜",
+    "country": "韩国",
+    "bio": "场上速度最快：刚踢完头，后踢已经跟上。",
+    "sig": "踢头、后踢",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "阿斯特丽德·林德奎斯特",
+    "country": "瑞典",
+    "bio": "179 厘米的冷静：把所有人都挡在前腿之外。",
+    "sig": "前腿连踢三次",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "露西亚·莫雷诺",
+    "country": "西班牙",
+    "bio": "反击型：看穿对手，用转身踢回敬。",
+    "sig": "横踢、旋风踢",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "卡米耶·洛朗",
+    "country": "法国",
+    "bio": "全场最长的腿，加上爆发力十足的后踢。",
+    "sig": "跳起后踢，接着横踢头部",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "瓦莱里娅·里奥斯",
+    "country": "墨西哥",
+    "bio": "烈火与压迫：腿不落地连出两记横踢，再接下劈。",
+    "sig": "两记横踢、下劈",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "朴真宇",
+    "country": "韩国",
+    "bio": "现任冠军：样样最强。",
+    "sig": "前腿两次、后旋踢",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "格列布·奥尔洛夫",
+    "country": "俄罗斯",
+    "bio": "圆规：190 厘米的身高，加上前腿侧踢。",
+    "sig": "跳起侧踢、踢头",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "拉斐尔·利马",
+    "country": "巴西",
+    "bio": "陷阱：等你出错，再用后踢惩罚。",
+    "sig": "出拳、后踢",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "凯雷姆·伊尔德兹",
+    "country": "土耳其",
+    "bio": "旋风：横踢头部后直接接 360° 转身。",
+    "sig": "横踢、360° 横踢",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "马库斯·里德",
+    "country": "美国",
+    "bio": "188 厘米：长腿先量好到头部的距离，再接后旋踢。",
+    "sig": "试探、踢头、后旋踢",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "济州 · 天地渊瀑布",
+   "paris": "巴黎，法国",
+   "chichen": "尤卡坦 · 奇琴伊察",
+   "hanok": "韩屋，韩国",
+   "istanbul": "伊斯坦布尔 · 日落时的博斯普鲁斯海峡",
+   "beijing": "北京，中国"
+  },
+  "belts": {
+   "white": "白带",
+   "yellow": "黄带",
+   "green": "绿带",
+   "blue": "蓝带",
+   "red": "红带",
+   "black": "黑带"
+  },
+  "opens": {
+   "yellow": "下劈、勾踢和后踢",
+   "blue": "后旋踢和旋风踢",
+   "red": "腾空踢",
+   "black": "360°横踢和腾空后旋踢"
+  },
+  "exam": "太极品势、实战和击破。段位考试在首尔。",
+  "buy": "一次购买，永久拥有。无订阅，无广告。",
+  "sig": "绝招",
+  "score": "拳击躯干 1 分，腿击躯干 2 分，头部 3 分，转身踢 4 分和 6 分。",
+  "arenas": "17 个场馆：罗马、巴黎、北京、韩国、贝加尔湖等",
+  "ten": "10 名选手，来自 9 个国家，各有绝招"
+ },
+ "zh-hant": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "金有娜",
+    "country": "韓國",
+    "bio": "場上最快：踢頭之後，後踢（dwi chagi）緊接而來。",
+    "sig": "踢頭、後踢",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "阿斯特麗德·林德奎斯特",
+    "country": "瑞典",
+    "bio": "179 公分的冷靜：用前腿把所有人擋在外面。",
+    "sig": "前腿連踢三次",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "露西亞·莫雷諾",
+    "country": "西班牙",
+    "bio": "反擊型：看穿對手，用轉身踢回敬。",
+    "sig": "旋踢、旋風踢",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "卡米耶·洛朗",
+    "country": "法國",
+    "bio": "全場最長的腿，加上爆發力十足的後踢（dwi chagi）。",
+    "sig": "跳起後踢，接著旋踢頭部",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "瓦萊里婭·里奧斯",
+    "country": "墨西哥",
+    "bio": "烈火與壓迫：腿不落地連出兩記旋踢，再接下壓。",
+    "sig": "兩記旋踢、下壓",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "朴真宇",
+    "country": "韓國",
+    "bio": "現任冠軍：樣樣最強。",
+    "sig": "前腿踢兩次、後旋踢",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "格列布·奧爾洛夫",
+    "country": "俄羅斯",
+    "bio": "圓規：190 公分的身高，加上前腿側踢（yeop chagi）。",
+    "sig": "跳起側踢、踢頭",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "拉斐爾·利馬",
+    "country": "巴西",
+    "bio": "陷阱：等你出錯，再用後踢（dwi chagi）懲罰。",
+    "sig": "出拳、後踢",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "凱雷姆·伊爾德茲",
+    "country": "土耳其",
+    "bio": "旋風：踢頭之後直接轉出 360° 整圈。",
+    "sig": "旋踢、360° 旋踢",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "馬庫斯·里德",
+    "country": "美國",
+    "bio": "188 公分：長腿先量好踢頭的距離，再接後旋踢。",
+    "sig": "試探、踢頭、後旋踢",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "濟州 · 天地淵瀑布",
+   "paris": "巴黎，法國",
+   "chichen": "猶加敦 · 奇琴伊察",
+   "hanok": "韓屋，韓國",
+   "istanbul": "伊斯坦堡 · 日落時的博斯普魯斯海峽",
+   "beijing": "北京，中國"
+  },
+  "belts": {
+   "white": "白帶",
+   "yellow": "黃帶",
+   "green": "綠帶",
+   "blue": "藍帶",
+   "red": "紅帶",
+   "black": "黑帶"
+  },
+  "opens": {
+   "yellow": "下壓、勾踢和後踢",
+   "blue": "後旋踢和旋風踢",
+   "red": "騰空踢",
+   "black": "360°旋踢和騰空後旋踢"
+  },
+  "exam": "太極品勢、對練和擊破。段位考試在首爾。",
+  "buy": "一次購買，永久擁有。無訂閱，無廣告。",
+  "sig": "招牌技",
+  "score": "拳擊軀幹 1 分，腿擊軀幹 2 分，頭部 3 分，轉身踢 4 分和 6 分。",
+  "arenas": "17 個場館：羅馬、巴黎、北京、韓國、貝加爾湖等",
+  "ten": "10 名選手，來自 9 個國家，各有招牌技"
+ },
+ "ja": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "韓国",
+    "bio": "マット最速。上段蹴りの直後にdwi chagiが飛んでくる。",
+    "sig": "上段蹴り、後ろ蹴り",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "スウェーデン",
+    "bio": "179cmの冷静さ。前足一本で誰も寄せつけない。",
+    "sig": "前足3連発",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "スペイン",
+    "bio": "カウンター型。相手を読み、回転蹴りで返す。",
+    "sig": "回し蹴り、トルネード",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "フランス",
+    "bio": "大会一の足の長さと、爆発的なdwi chagi。",
+    "sig": "跳び後ろ蹴り、上段回し蹴り",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "メキシコ",
+    "bio": "闘志とプレッシャー。足を下ろさず回し蹴り2発、そしてかかと落とし。",
+    "sig": "回し蹴り2発、かかと落とし",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "韓国",
+    "bio": "現王者。すべてが最高水準。",
+    "sig": "前足2発、後ろ回し蹴り",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "ロシア",
+    "bio": "コンパス：190cm、前足の横蹴り。",
+    "sig": "跳び横蹴り、上段蹴り",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "ブラジル",
+    "bio": "罠：ミスを待ち、dwi chagiで仕留める。",
+    "sig": "パンチ、後ろ蹴り",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "トルコ",
+    "bio": "つむじ風：上段蹴りからそのまま360°回転。",
+    "sig": "回し蹴り、360°回し蹴り",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "アメリカ",
+    "bio": "188cm。長い足で頭までの間合いを測り、後ろ回し蹴り。",
+    "sig": "探り、上段蹴り、後ろ回し蹴り",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "済州 · 天地淵滝",
+   "paris": "パリ、フランス",
+   "chichen": "ユカタン · チチェン・イッツァ",
+   "hanok": "韓屋、韓国",
+   "istanbul": "イスタンブール · 夕暮れのボスポラス",
+   "beijing": "北京、中国"
+  },
+  "belts": {
+   "white": "白帯",
+   "yellow": "黄帯",
+   "green": "緑帯",
+   "blue": "青帯",
+   "red": "赤帯",
+   "black": "黒帯"
+  },
+  "opens": {
+   "yellow": "かかと落とし、掛け蹴り、後ろ蹴り",
+   "blue": "後ろ回し蹴りとトルネードキック",
+   "red": "跳び蹴り",
+   "black": "360°回し蹴りと跳び後ろ回し蹴り"
+  },
+  "exam": "太極のプムセ、試合、板割り。昇段審査はソウルで。",
+  "buy": "買い切りでずっと使えます。サブスクリプションも広告もなし。",
+  "sig": "必殺技",
+  "score": "胴へのパンチ1、胴への蹴り2、頭3、回転蹴り4と6。",
+  "arenas": "17のアリーナ：ローマ、パリ、北京、韓国、バイカル湖など",
+  "ten": "選手10人：9か国から参戦、それぞれに必殺技"
+ },
+ "vi": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "Hàn Quốc",
+    "bio": "Nhanh nhất trên thảm: đá đầu xong là dwi chagi tới ngay.",
+    "sig": "đá đầu, đá hậu",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "Thụy Điển",
+    "bio": "179 cm điềm tĩnh: chân trước giữ mọi đối thủ ngoài tầm.",
+    "sig": "ba cú chân trước",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "Tây Ban Nha",
+    "bio": "Phản đòn: đọc bài đối thủ và đáp trả bằng đòn xoay.",
+    "sig": "vòng cầu, lốc xoáy",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "Pháp",
+    "bio": "Đôi chân dài nhất giải và cú dwi chagi bùng nổ.",
+    "sig": "nhảy đá hậu, vòng cầu vào đầu",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "Mexico",
+    "bio": "Rực lửa và dồn ép: hai cú vòng cầu không hạ chân rồi đá chẻ.",
+    "sig": "hai cú vòng cầu, đá chẻ",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "Hàn Quốc",
+    "bio": "Đương kim vô địch: hội tụ mọi điểm mạnh.",
+    "sig": "hai cú chân trước, xoay sau",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "Nga",
+    "bio": "Compa: cao 190 cm, chân trước đá chặn.",
+    "sig": "bay đá ngang, đá đầu",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "Brazil",
+    "bio": "Cạm Bẫy: chờ bạn mắc lỗi rồi trừng phạt bằng dwi chagi.",
+    "sig": "đấm, đá hậu",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "Thổ Nhĩ Kỳ",
+    "bio": "Cơn Lốc: vòng cầu vào đầu rồi xoay luôn 360°.",
+    "sig": "vòng cầu, vòng cầu 360°",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "Mỹ",
+    "bio": "188 cm: chân dài dò tầm đầu, rồi đá xoay sau.",
+    "sig": "dò tầm, đá đầu, xoay sau",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "Jeju · thác Cheonjiyeon",
+   "paris": "Paris, Pháp",
+   "chichen": "Yucatán · Chichén Itzá",
+   "hanok": "Hanok, Hàn Quốc",
+   "istanbul": "Istanbul · hoàng hôn Bosphorus",
+   "beijing": "Bắc Kinh, Trung Quốc"
+  },
+  "belts": {
+   "white": "Đai trắng",
+   "yellow": "Đai vàng",
+   "green": "Đai xanh lá",
+   "blue": "Đai xanh dương",
+   "red": "Đai đỏ",
+   "black": "Đai đen"
+  },
+  "opens": {
+   "yellow": "Đá chẻ, đá móc và đá hậu",
+   "blue": "Đá xoay sau và đá lốc xoáy",
+   "red": "Các đòn bay",
+   "black": "Xoay 360° và nhảy đá xoay sau"
+  },
+  "exam": "Bài quyền Thái Cực, trận đấu và công phá. Thi lên đẳng tại Seoul.",
+  "buy": "Mua một lần, dùng mãi. Không gói đăng ký, không quảng cáo.",
+  "sig": "Tuyệt chiêu",
+  "score": "Đấm thân — 1, đá thân — 2, đá đầu — 3, đòn xoay — 4 và 6.",
+  "arenas": "17 sân đấu: Rome, Paris, Bắc Kinh, Hàn Quốc, Baikal và nhiều nơi khác",
+  "ten": "10 võ sĩ từ 9 quốc gia, mỗi người một tuyệt chiêu"
+ },
+ "th": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "เกาหลีใต้",
+    "bio": "เร็วที่สุดในสนาม: เตะหัวปุ๊บ dwi chagi ตามมาทันที",
+    "sig": "เตะหัว ถีบกลับหลัง",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "สวีเดน",
+    "bio": "179 ซม. กับความนิ่ง: กันทุกคนไว้ที่ปลายขาหน้า",
+    "sig": "ขาหน้าสามครั้ง",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "สเปน",
+    "bio": "นักสวนกลับ: อ่านคู่ต่อสู้ออกแล้วสวนด้วยเตะหมุนตัว",
+    "sig": "เตะเฉียง ทอร์นาโด",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "ฝรั่งเศส",
+    "bio": "ขายาวที่สุดในรายการ พร้อม dwi chagi สุดระเบิด",
+    "sig": "กระโดดถีบกลับหลังและเตะเฉียงเข้าหัว",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "เม็กซิโก",
+    "bio": "ร้อนแรงและกดดัน: เตะเฉียงสองครั้งโดยไม่วางเท้า แล้วเตะสับ",
+    "sig": "เตะเฉียงสองครั้ง เตะสับ",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "เกาหลีใต้",
+    "bio": "แชมป์คนปัจจุบัน: รวมทุกอย่างที่ดีที่สุด",
+    "sig": "ขาหน้าสองครั้ง จระเข้ฟาดหาง",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "รัสเซีย",
+    "bio": "วงเวียน: สูง 190 ซม. กับถีบสกัดขาหน้า",
+    "sig": "กระโดดถีบข้าง เตะหัว",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "บราซิล",
+    "bio": "กับดัก: รอให้คุณพลาดแล้วสวนด้วย dwi chagi",
+    "sig": "ชก ถีบกลับหลัง",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "ตุรกี",
+    "bio": "พายุหมุน: เตะหัวแล้วหมุน 360° ต่อทันที",
+    "sig": "เตะเฉียง เตะเฉียง 360°",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "สหรัฐฯ",
+    "bio": "188 ซม.: ขายาวหยั่งระยะที่หัว แล้วตามด้วยจระเข้ฟาดหาง",
+    "sig": "หยั่งระยะ เตะหัว จระเข้ฟาดหาง",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "เชจู · น้ำตกชอนจียอน",
+   "paris": "ปารีส ฝรั่งเศส",
+   "chichen": "ยูกาตัน · ชิเชนอิตซา",
+   "hanok": "ฮันอก เกาหลีใต้",
+   "istanbul": "อิสตันบูล · บอสฟอรัสยามอาทิตย์ตก",
+   "beijing": "ปักกิ่ง จีน"
+  },
+  "belts": {
+   "white": "สายขาว",
+   "yellow": "สายเหลือง",
+   "green": "สายเขียว",
+   "blue": "สายน้ำเงิน",
+   "red": "สายแดง",
+   "black": "สายดำ"
+  },
+  "opens": {
+   "yellow": "เตะสับ เตะเกี่ยว และถีบกลับหลัง",
+   "blue": "จระเข้ฟาดหาง และเตะทอร์นาโด",
+   "red": "ท่ากระโดดเตะ",
+   "black": "เตะหมุน 360° และกระโดดจระเข้ฟาดหาง"
+  },
+  "exam": "พุมเซ่แทกึก ไฟต์ และทำลายแผ่นไม้ ส่วนดั้งสอบที่โซล",
+  "buy": "ซื้อครั้งเดียว ใช้ได้ตลอดไป ไม่ต้องสมัครสมาชิก ไม่มีโฆษณา",
+  "sig": "ท่าไม้ตาย",
+  "score": "ชกลำตัว 1 เตะลำตัว 2 เตะหัว 3 เตะหมุนตัว 4 และ 6",
+  "arenas": "17 สนาม: โรม ปารีส ปักกิ่ง เกาหลีใต้ ไบคาล และอีกมากมาย",
+  "ten": "นักสู้ 10 คน จาก 9 ประเทศ แต่ละคนมีท่าไม้ตาย"
+ },
+ "id": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "Korea",
+    "bio": "Tercepat di matras: tendangan kepala, lalu dwi chagi langsung menyusul.",
+    "sig": "ke kepala, tendangan belakang",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "Swedia",
+    "bio": "179 cm ketenangan: menahan semua lawan dengan kaki depan.",
+    "sig": "kaki depan tiga kali",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "Spanyol",
+    "bio": "Penyerang balik: membaca lawan dan membalas dengan tendangan putar.",
+    "sig": "melingkar, tornado",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "Prancis",
+    "bio": "Kaki terpanjang di turnamen dan dwi chagi yang eksplosif.",
+    "sig": "belakang lompat, lalu melingkar ke kepala",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "Meksiko",
+    "bio": "Api dan tekanan: dua dollyeo tanpa menurunkan kaki, lalu tendangan cangkul.",
+    "sig": "dua melingkar, cangkul",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "Korea",
+    "bio": "Juara bertahan: semua yang terbaik sekaligus.",
+    "sig": "kaki depan dua kali, kait putar",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "Rusia",
+    "bio": "Jangka: 190 cm dan cut kick kaki depan.",
+    "sig": "samping lompat, ke kepala",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "Brasil",
+    "bio": "Perangkap: menunggu kesalahan dan menghukum dengan dwi chagi.",
+    "sig": "pukulan, tendangan belakang",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "Turki",
+    "bio": "Angin Puyuh: melingkar ke kepala, langsung putaran 360°.",
+    "sig": "melingkar, melingkar 360°",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "AS",
+    "bio": "188 cm: kaki panjang mengukur jarak ke kepala, lalu kait putar.",
+    "sig": "ukur jarak, ke kepala, kait putar",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "Jeju · Air Terjun Cheonjiyeon",
+   "paris": "Paris, Prancis",
+   "chichen": "Yucatán · Chichén Itzá",
+   "hanok": "Hanok, Korea",
+   "istanbul": "Istanbul · Bosporus saat senja",
+   "beijing": "Beijing, Tiongkok"
+  },
+  "belts": {
+   "white": "Sabuk putih",
+   "yellow": "Sabuk kuning",
+   "green": "Sabuk hijau",
+   "blue": "Sabuk biru",
+   "red": "Sabuk merah",
+   "black": "Sabuk hitam"
+  },
+  "opens": {
+   "yellow": "Cangkul, kait, dan tendangan belakang",
+   "blue": "Kait putar ke kepala dan tornado",
+   "red": "Tendangan lompat",
+   "black": "Putaran 360° dan kait putar lompat"
+  },
+  "exam": "Poomsae Taegeuk, laga, dan pemecahan papan. Ujian Dan di Seoul.",
+  "buy": "Sekali beli untuk selamanya. Tanpa langganan, tanpa iklan.",
+  "sig": "Andalan",
+  "score": "Pukulan ke badan 1, tendangan ke badan 2, ke kepala 3, tendangan putar 4 dan 6.",
+  "arenas": "17 arena: Roma, Paris, Beijing, Korea, Baikal, dan lainnya",
+  "ten": "10 petarung dari 9 negara, masing-masing dengan jurus andalan"
+ },
+ "it": {
+  "fighters": [
+   {
+    "id": "yuna",
+    "name": "Kim Yuna",
+    "country": "Corea",
+    "bio": "La più veloce sul tatami: calcio alla testa e il dwi chagi è già in arrivo.",
+    "sig": "testa e calcio all’indietro",
+    "ko": "Eolgul dollyeo + dwi chagi",
+    "pts": "3 4"
+   },
+   {
+    "id": "astrid",
+    "name": "Astrid Lindqvist",
+    "country": "Svezia",
+    "bio": "179 cm di sangue freddo: tiene tutti a distanza con la gamba davanti.",
+    "sig": "triplo anteriore",
+    "ko": "Ap-bal sebeon chagi",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "lucia",
+    "name": "Lucía Moreno",
+    "country": "Spagna",
+    "bio": "Contrattacco: legge l’avversario e risponde con un calcio girato.",
+    "sig": "circolare e tornado",
+    "ko": "Dollyeo + dolgae chagi",
+    "pts": "2 6"
+   },
+   {
+    "id": "amara",
+    "name": "Camille Laurent",
+    "country": "Francia",
+    "bio": "Le gambe più lunghe del torneo e un dwi chagi esplosivo.",
+    "sig": "all’indietro in salto e circolare alla testa",
+    "ko": "Twieo dwi chagi + dollyeo",
+    "pts": "6 3"
+   },
+   {
+    "id": "valeria",
+    "name": "Valeria Ríos",
+    "country": "Messico",
+    "bio": "Fuoco e pressione: due circolari senza posare il piede, poi un’ascia dall’alto.",
+    "sig": "due circolari e ascia",
+    "ko": "Dubeon dollyeo + naeryeo",
+    "pts": "2 2 3"
+   },
+   {
+    "id": "tommy",
+    "name": "Park Jin-woo",
+    "country": "Corea",
+    "bio": "Il campione in carica: il meglio di tutto.",
+    "sig": "due anteriori e gancio girato",
+    "ko": "Ap-bal dubeon + twieo dwi huryeo",
+    "pts": "2 3 6"
+   },
+   {
+    "id": "gleb",
+    "name": "Gleb Orlov",
+    "country": "Russia",
+    "bio": "Il Compasso: 190 cm e yeop chagi con la gamba davanti.",
+    "sig": "laterale in salto e testa",
+    "ko": "Twieo yeop + eolgul dollyeo",
+    "pts": "2 3"
+   },
+   {
+    "id": "rafael",
+    "name": "Rafael Lima",
+    "country": "Brasile",
+    "bio": "La Trappola: aspetta l’errore e punisce col dwi chagi.",
+    "sig": "pugno e calcio all’indietro",
+    "ko": "Jireugi + twieo dwi chagi",
+    "pts": "1 4 3"
+   },
+   {
+    "id": "kerem",
+    "name": "Kerem Yıldız",
+    "country": "Turchia",
+    "bio": "Il Turbine: circolare alla testa e subito un giro di 360°.",
+    "sig": "circolare e circolare 360°",
+    "ko": "Dollyeo + mom dollyeo",
+    "pts": "3 4"
+   },
+   {
+    "id": "marcus",
+    "name": "Marcus Reed",
+    "country": "USA",
+    "bio": "188 cm: la gamba lunga misura la distanza dalla testa, poi il gancio girato.",
+    "sig": "sonda, testa e gancio girato",
+    "ko": "Dubeon eolgul + dwi huryeo",
+    "pts": "3 6"
+   }
+  ],
+  "places": {
+   "jeju": "Jeju · cascata Cheonjiyeon",
+   "paris": "Parigi, Francia",
+   "chichen": "Yucatán · Chichén Itzá",
+   "hanok": "Hanok, Corea",
+   "istanbul": "Istanbul · il Bosforo al tramonto",
+   "beijing": "Pechino, Cina"
+  },
+  "belts": {
+   "white": "Cintura bianca",
+   "yellow": "Cintura gialla",
+   "green": "Cintura verde",
+   "blue": "Cintura blu",
+   "red": "Cintura rossa",
+   "black": "Cintura nera"
+  },
+  "opens": {
+   "yellow": "Ad ascia, a gancio e all’indietro",
+   "blue": "Il gancio girato alla testa e il tornado",
+   "red": "Quelli in salto",
+   "black": "Il 360° e il gancio girato in salto"
+  },
+  "exam": "Poomsae Taegeuk, un incontro e rotture. Esami di dan a Seul.",
+  "buy": "Un acquisto, per sempre. Niente abbonamenti né pubblicità.",
+  "sig": "Speciale",
+  "score": "Pugno al tronco 1, calcio al tronco 2, alla testa 3, calci girati 4 e 6.",
+  "arenas": "17 arene: Roma, Parigi, Pechino, Corea, Bajkal e altre",
+  "ten": "10 atleti da 9 Paesi, ognuno con il suo colpo speciale"
+ }
+}

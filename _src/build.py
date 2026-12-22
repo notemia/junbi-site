@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Builds the Junbi site (landing, privacy policy, support) in 12 languages. Run from the repo root: python3 _src/build.py
-Copy lives in _src/langs.py. English also serves en-GB, Spanish also serves es-MX (same URLs in App Store Connect)."""
+"""Builds the Junbi site: the landing page in the 18 languages of the game (_src/landing, see its page.py), privacy policy and support in 12. Run from the repo root: python3 _src/build.py
+Needs fonttools and brotli (the landing's fonts are cut to the letters each page uses). Copy of the privacy and support pages lives in _src/langs.py. English also serves en-GB, Spanish also serves es-MX (same URLs in App Store Connect)."""
 import html, os, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); SITE = os.path.expanduser(os.environ.get('JUNBI_OUT', os.path.dirname(HERE))); sys.path.insert(0, HERE)
 from langs import L
@@ -52,12 +52,7 @@ def page(code, folder, kind):
     h.append(f'<header><div class="wrap bar"><a class="brand" href="{up}{folder}"><img src="{up}icon.png?v={IV}" alt=""><span>{e(t["name"])}</span></a><nav>')
     for k, lbl in nav: h.append(f'<a href="{up}{folder}{k}"{" class=on" if k == kind else ""}>{e(lbl)}</a>')
     h.append('</nav></div></header><main class="wrap">')
-    if kind == '':
-        h.append(f'<div class="hero"><img src="{up}icon.png?v={IV}" alt="{e(t["name"])}"><div><h1 style="margin:0">{e(t["name"])}</h1><p class="mut" style="font-size:1.2rem;margin:.2rem 0">{e(t["tag"])}</p></div></div>')
-        h.append(f'<p>{e(t["lead"])}</p><ul class="f">' + ''.join(f'<li>{e(x)}</li>' for x in t['features']) + '</ul>')
-        if STORE: h.append(f'<a class="btn" href="{STORE}">App Store</a>')
-        h.append(f'<a class="btn o" href="privacy.html">{e(t["privacy"])}</a><a class="btn o" href="support.html">{e(t["support"])}</a>')
-    elif kind == 'privacy.html':
+    if kind == 'privacy.html':
         h.append(f'<h1>{e(t["priv_title"])}</h1><p class="mut">{e(t["updated"])}</p><p>{e(t["priv_intro"])}</p>')
         for hd, ps in t['sections']:
             h.append(f'<h2>{e(hd)}</h2>')
@@ -81,14 +76,18 @@ if sys.argv[1:] == ['redirect']:
     for x in ('sitemap.xml', 'robots.txt'):
         if os.path.exists(os.path.join(SITE, x)): os.remove(os.path.join(SITE, x))
     print('redirects to', BASE); sys.exit()
+import landing.page as landing
 for c, f, _ in ORDER:
     os.makedirs(os.path.join(SITE, f), exist_ok=True)
-    for kind in ('', 'privacy.html', 'support.html'):
-        open(os.path.join(SITE, f, kind or 'index.html'), 'w', encoding='utf-8').write(page(c, f, kind))
+    for kind in ('privacy.html', 'support.html'):
+        open(os.path.join(SITE, f, kind), 'w', encoding='utf-8').write(page(c, f, kind))
+n = landing.build(SITE, BASE, {c: (L[c]['privacy'], L[c]['support']) for c, _, _ in ORDER}, MAIL, f'icon.png?v={IV}')
 open(os.path.join(SITE, 'style.css'), 'w').write(CSS)
 shutil.copy(os.path.join(os.path.dirname(HERE), 'icon.png'), os.path.join(SITE, 'icon.png')) if os.path.abspath(SITE) != os.path.dirname(HERE) else None
 open(os.path.join(SITE, '.nojekyll'), 'w').write('')
 open(os.path.join(SITE, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
-urls = ''.join(f'<url><loc>{BASE}{f}{k}</loc></url>' for _, f, _ in ORDER for k in ('', 'privacy.html', 'support.html'))
-open(os.path.join(SITE, 'sitemap.xml'), 'w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
-print('built', len(ORDER) * 3, 'pages')
+# the lines for the common sitemap.xml of notemia.app (python3 _src/build.py writes them here, they are put there by hand)
+alt = ''.join(f'<xhtml:link rel="alternate" hreflang="{l[2]}" href="{BASE}{l[1]}"/>' for l in landing.LANGS) + f'<xhtml:link rel="alternate" hreflang="en-GB" href="{BASE}"/><xhtml:link rel="alternate" hreflang="x-default" href="{BASE}"/>'
+urls = ''.join(f'\n  <url><loc>{BASE}{l[1]}</loc>{alt}</url>' for l in landing.LANGS) + ''.join(f'\n  <url><loc>{BASE}{f}{k}</loc></url>' for _, f, _ in ORDER for k in ('privacy.html', 'support.html'))
+open(os.path.join(SITE, 'sitemap.xml'), 'w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}\n</urlset>')
+print('built', n, 'landing pages and', len(ORDER) * 2, 'privacy and support pages')
