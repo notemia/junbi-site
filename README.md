@@ -10,7 +10,7 @@ It is served from the folder `junbi/` of the `notemia/app` repository; the sourc
   - `SOON` in `page.py`: languages that the released game does not have yet (ja, vi, th, id, it). Their pages say so. **Empty it when that version is in the App Store.**
 - **Privacy policy and support**, 17 languages (es-MX uses the Spanish pages): `_src/langs.py` with `extra.py` and `stats.py`; ja, vi, th, id and it are in `_src/langs_new.py`, already merged. When the policy changes, change both places.
 - All landing texts and the five new policies were proofread on 2026-12-22 by AI editors, one per language group, not by people.
-  `BIO` and `O` in `copy_.py` hold lines corrected here before the game's own tables: remove them when the game has the same text.
+  The texts were made plainer on 2026-12-23 and proofread again the same way. `BIO` (one plain fact about each fighter), `O`, `X` and `SIG` in `copy_.py` replace the game's own short lines on the page; the game itself is not changed.
 
 Build into a clone of `notemia/app` (needs Python with `fonttools` and `brotli`):
 

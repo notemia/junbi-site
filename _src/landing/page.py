@@ -2,7 +2,7 @@
 Copy: copy_.py; the game's own words: game.json (pull_game.py); pictures: media/ (media.py). Called by _src/build.py."""
 import hashlib, html, json, os, re, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-from copy_ import C, O, BIO
+from copy_ import C, O, BIO, X, SIG
 G = json.load(open(HERE + '/game.json', encoding='utf-8'))
 APP = '6835348640'; STORE = f'https://apps.apple.com/app/id{APP}'
 # folder of the language, hreflang, its own name, the folder of its privacy and support pages (es-MX: the Spanish ones)
@@ -61,7 +61,7 @@ def ver(name, ext='avif'):
     return _v[k]
 
 def body(code, folder, labels, mail):
-    c, g = C[code], G[code]; up = '../' * folder.count('/'); fs = {f['id']: {**f, 'bio': BIO.get((code, f['id']), f['bio'])} for f in g['fighters']}; opens = {**g['opens'], **O.get(code, {})}; help_ = up + next(l[4] for l in LANGS if l[0] == code)
+    c, g = C[code], {**G[code], **X.get(code, {})}; up = '../' * folder.count('/'); fs = {f['id']: {**f, 'bio': BIO[code, f['id']], 'sig': SIG.get(code, {}).get(f['id'], f['sig'])} for f in g['fighters']}; opens = {**g['opens'], **O.get(code, {})}; help_ = up + next(l[4] for l in LANGS if l[0] == code)
     opens.update(white=c['white'], green=c['green']); h = []; w = h.append
     v, vs = ver('hero'), ver('hero-s')
     w(f'<header class="hero hit"' + (f' style="--hs:{HS[code]}"' if code in HS else '') + '>' + f'<div class="pic"><picture><source media="{PHONE}" type="image/avif" srcset="{up}a/hero-s.avif?v={vs}"><source media="{PHONE}" srcset="{up}a/hero-s.webp?v={vs}"><source type="image/avif" srcset="{up}a/hero.avif?v={v}">'
@@ -81,7 +81,7 @@ def body(code, folder, labels, mail):
     w(f'</ol><p class="buy">{e(g["buy"])}</p></section>')
     # places
     w(f'<section class="places"><h2>{e(g["arenas"])}</h2><ul class="row">')
-    for k, x in PLACES: w(f'<li style="--x:{x}%">{pic(up, k, 720, 1000, g["places"][k] + " — Junbi")}<span>{e(re.split(r"[·,،，、]", g["places"][k])[0].strip() if k != "hanok" else g["places"][k])}</span></li>')
+    for k, x in PLACES: w(f'<li style="--x:{x}%">{pic(up, k, 720, 1000, g["places"][k] + " — Junbi")}<span>{e(re.split(r"[·,،，、]" + ("| " if code == "th" else ""), g["places"][k])[0].strip() if k != "hanok" else g["places"][k])}</span></li>')
     # fighters: ten radio buttons, no script
     w(f'</ul></section><section class="fighters"><h2>{e(g["ten"])}</h2><style>' + ''.join(f'#f-{i}:checked~.faces [for=f-{i}] img{{opacity:1}}#f-{i}:checked~.faces [for=f-{i}]::after{{transform:none}}#f-{i}:checked~.w-{i}{{display:grid}}#f-{i}:focus-visible~.faces [for=f-{i}]{{outline:3px solid var(--gold)}}' for i in ORDER) + '</style>')
     for i in ORDER: w(f'<input class="sr" type="radio" name="f" id="f-{i}"{" checked" if i == ORDER[0] else ""}>')
@@ -90,7 +90,7 @@ def body(code, folder, labels, mail):
         f = fs[i]; w(f'<article class="who w-{i}"><div><h3>{e(f["name"])}' + (f'<span class="tag">{e(c["free"])}</span>' if i == 'marcus' else '') + f'</h3><p>{e(f["country"])}</p><p class="bio">{e(f["bio"])}</p></div><div class="sig"><b>{e(g["sig"])}</b><strong lang="ko-Latn" dir="ltr">{e(f["ko"])}</strong><span>{e(f["sig"])}</span><p class="pts" role="img" aria-label="{f["pts"].replace(" ", " + ")}">' + ''.join(f'<i>{p}</i>' for p in f['pts'].split()) + '</p></div></article>')
     # questions, the call
     w(f'</section><section class="end weave"><div><h2>{e(c["faq"])}</h2>')
-    for n, (a, b) in enumerate(c['qa']): w(f'<details{" open" if n == 0 else ""}><summary>{e(a)}</summary><p>{e(b.replace("{score}", g["score"]))}</p></details>')
+    for n, (a, b) in enumerate(c['qa']): w(f'<details{" open" if n == 0 else ""}><summary>{e(a)}</summary><p>{e(b)}</p></details>')
     qr = open(HERE + '/qr.svg', encoding='utf-8').read()
     w(f'</div><div class="call"><p class="big" lang="ko" aria-hidden="true">준비</p><h2>{br(c["junbi"])}</h2><p>{e(c["junbi_p"])}</p><a class="cta" href="{STORE}">{e(c["cta"])}</a><div class="scan">{qr}<p>{e(c["qr"])}</p></div></div></section></main>')
     w(f'<footer class="stitch"><p class="thread" aria-hidden="true"><span lang="ko">준비</span><b>JUNBI</b></p><a href="{help_ or "./"}privacy.html">{e(labels[0])}</a><a href="{help_ or "./"}support.html">{e(labels[1])}</a><a href="mailto:{mail}">{mail}</a><span>© 2026 Notemia</span></footer>')
@@ -101,7 +101,7 @@ def ld(code, url, base):
     game = {'@type': ['VideoGame', 'MobileApplication'], '@id': base + '#game', 'name': 'Junbi: Olympic Taekwondo', 'alternateName': ['Junbi', '준비'], 'url': url, 'description': c['desc'], 'image': base + 'a/og.jpg', 'screenshot': [base + f'a/{k}.webp' for k in ('hero', 'hanok', 'exam')],
             'genre': ['Fighting game', 'Sports game', 'Martial arts'], 'applicationCategory': 'GameApplication', 'operatingSystem': 'iOS 15+, iPadOS 15+, macOS 12+', 'gamePlatform': ['iPhone', 'iPad', 'Mac'], 'playMode': ['SinglePlayer', 'MultiPlayer'],
             'inLanguage': [l[2] for l in LANGS if l[0] not in SOON] + ['en-GB'], 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD', 'url': STORE, 'availability': 'https://schema.org/InStock'}, 'installUrl': STORE, 'sameAs': [STORE], 'publisher': {'@type': 'Organization', 'name': 'Notemia', 'url': 'https://notemia.app/'}}
-    faq = {'@type': 'FAQPage', 'inLanguage': hl, 'mainEntity': [{'@type': 'Question', 'name': a, 'acceptedAnswer': {'@type': 'Answer', 'text': b.replace('{score}', g['score'])}} for a, b in c['qa']]}
+    faq = {'@type': 'FAQPage', 'inLanguage': hl, 'mainEntity': [{'@type': 'Question', 'name': a, 'acceptedAnswer': {'@type': 'Answer', 'text': b}} for a, b in c['qa']]}
     return json.dumps({'@context': 'https://schema.org', '@graph': [game, faq]}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 
 def build(site, base, labels, mail, icon):
