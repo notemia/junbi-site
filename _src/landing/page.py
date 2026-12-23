@@ -16,6 +16,8 @@ ORDER = ['marcus', 'yuna', 'kerem', 'lucia', 'tommy', 'astrid', 'rafael', 'amara
 BELTS = [('white', '#fbfcfe', '#0a0d14', '46%', '66%'), ('yellow', '#f3c22b', '#0a0d14', '50%', '73%'), ('green', '#157a45', '#fff', '54%', '73%'), ('blue', '#1c4fb8', '#fff', '58%', '84%'), ('red', '#c31f27', '#fff', '62%', '92%'), ('black', '#0c0e13', '#fff', '100%', '100%')]
 PLACES = [('hanok', 25), ('jeju', 66), ('paris', 20), ('istanbul', 66), ('beijing', 58), ('chichen', 72)]      # x: where the kick is in the picture, for the narrow slabs
 # long words of the heading: its size next to the lapel (on a wide screen)
+# the hero replay: frames of media/hero.mp4 (60 a second), written by media.py; the contact, the still picture, the last one, the points
+HERO = json.load(open(HERE + '/media/hero.json'))
 PHONE = '(max-width:820px),(max-aspect-ratio:1/1)'; WIDE = '(min-width:820.02px) and (min-aspect-ratio:1001/1000)'      # the two layouts, as in style.css and replay.js
 HS = {'it': .74, 'pt-br': .86, 'ja': .8, 'id': .82, 'ru': .92, 'de': .77, 'vi': .73, 'fr': .84, 'es': .82, 'es-mx': .81, 'th': .86, 'pl': .88}
 SYS = {'ar': '"Geeza Pro","SF Arabic","Segoe UI","Noto Naskh Arabic",Tahoma,sans-serif', 'ko': '"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif', 'ja': '"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif',
@@ -68,8 +70,8 @@ def body(code, folder, labels, mail):
     w(f'<nav class="top"><a class="brand" href="{up}{folder}" aria-label="Junbi">JUNBI <i lang="ko" aria-hidden="true">준비</i></a><details class="lang"><summary>{e(c["lang"])}</summary><ul>')
     for lc, f, hl, nm, _ in LANGS: w(f'<li><a href="{up or "./"}{f}" hreflang="{hl}" lang="{hl}"{" aria-current=page" if lc == code else ""}>{nm}</a></li>')
     w('</ul></details></nav>')
-    w(f'<p class="verdict" aria-hidden="true"><b dir="ltr">+6</b><span>{e(c["verdict"])}</span></p>')
-    w(f'<div class="board stitch"><p class="side chung"><span dir="auto">{e(fs["rafael"]["name"])}</span><b>0</b></p><div class="jog"><p dir="auto"><b>{e(c["replay"])}</b><span>{e(c["drag"])}</span></p><div class="track"><input type="range" min="0" max="46" value="25" aria-label="{q(c["replay"] + ": " + c["drag"])}"></div></div><p class="side hong"><b id="s">6</b><span dir="auto">{e(fs["tommy"]["name"])}</span></p></div>')
+    w(f'<p class="verdict" aria-hidden="true"><b dir="ltr">+{HERO["pts"]}</b><span>{e(c["verdict"])}</span></p>')
+    w(f'<div class="board stitch"><p class="side chung"><span dir="auto">{e(fs["yuna"]["name"])}</span><b id="s">{HERO["pts"]}</b></p><div class="jog"><p dir="auto"><b>{e(c["replay"])}</b><span>{e(c["drag"])}</span></p><div class="track"><input type="range" min="0" max="{HERO["end"]}" value="{HERO["rest"]}" aria-label="{q(c["replay"] + ": " + c["drag"])}"></div></div><p class="side hong"><b>0</b><span dir="auto">{e(fs["tommy"]["name"])}</span></p></div>')
     w(f'<div class="say"><h1>{br(c["h1"])}</h1><p class="lead">{e(c["lead"])}</p><a class="cta" href="{STORE}">{e(c["cta"])}</a><p class="plat">{e(c["plat"])}</p>' + (f'<p class="soon">{e(c["soon"])}</p>' if code in SOON else '') + '</div></header><main>')
     # belts
     w(f'<section class="belts weave"><header><h2>{e(c["belts"])}</h2><p>{e(g["exam"])}</p></header><div class="exam">{pic(up, "exam", 720, 900, g["exam"])}</div><ol>')
@@ -105,9 +107,11 @@ def ld(code, url, base):
 def build(site, base, labels, mail, icon):
     """Every language's index.html and the folder a/. labels: {language: (privacy, support)} of the pages that exist."""
     os.makedirs(site + '/a', exist_ok=True)
-    for f in os.listdir(HERE + '/media'): shutil.copy(f'{HERE}/media/{f}', f'{site}/a/{f}')
+    for f in os.listdir(HERE + '/media'):
+        if f != 'hero.json': shutil.copy(f'{HERE}/media/{f}', f'{site}/a/{f}')
     mini = lambda s: re.sub(r'\s*\n\s*', '', re.sub(r'/\*.*?\*/', '', s, flags=re.S))
-    css, js = mini(open(HERE + '/style.css', encoding='utf-8').read()), mini(open(HERE + '/replay.js', encoding='utf-8').read())
+    frames = lambda f: mini(re.sub('@(HIT|REST|END|PTS)', lambda m: str(HERO[m[1].lower()]), open(f'{HERE}/{f}', encoding='utf-8').read()))      # @HIT and the others: media/hero.json
+    css, js = frames('style.css'), frames('replay.js')
     for code, folder, hl, _, legal in LANGS:
         c = C[code]; up = '../' * folder.count('/'); url = base + folder; lb = labels[legal.strip('/') or 'en'] if legal or code == 'en' else labels['en']; b = body(code, folder, lb, mail)
         text = html.unescape(re.sub(r'<style>.*?</style>|<svg.*?</svg>|<[^>]+>', ' ', b)); fc, first = fonts(code, text, site)
