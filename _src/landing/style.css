@@ -94,7 +94,7 @@ footer{background-color:var(--ink);color:#c6cedc;padding:30px var(--pad) 34px;di
  .say{width:auto;padding:18px var(--pad) 34px;align-self:auto;display:flex;flex-direction:column;align-items:flex-start}h1{font-size:clamp(32px,9.2vw,52px);max-width:none}.say .cta{order:1;margin-top:15px}.plat{order:2;margin-top:9px}.lead{order:3;margin:16px 0 0}.soon{order:4}.cta{font-size:20px}
  .belts{padding-top:44px;border-top:1px solid #dbe0ea}.belts header{width:auto}.belts li{gap:14px}.belts li em{font-size:17px}.belts ol{margin-top:0}
  .belt{--w:var(--m);min-height:70px;padding-block:9px}.belts li:last-child .belt{padding-inline-end:68px}.dan{gap:6px}.dan i{width:7px}
- .exam{position:static;width:auto;max-width:none;margin-top:26px}.exam img,[dir=rtl] .exam img{clip-path:none;aspect-ratio:3/2;object-fit:cover;object-position:50% 0}
+ /* the whole picture: the boards are at its bottom */.exam{position:static;width:auto;max-width:520px;margin:26px auto 0}.exam img,[dir=rtl] .exam img{clip-path:none}
  .row{height:auto;overflow-x:auto;scroll-snap-type:x mandatory;margin:26px 0 0;scrollbar-width:none;--k:26px}.row::-webkit-scrollbar{display:none}.row li,.row li:hover{flex:0 0 min(68vw,420px);aspect-ratio:18/25;scroll-snap-align:center}
  .fighters{padding-inline:0}.fighters h2{padding:0 var(--pad)}.faces{display:flex;overflow-x:auto;scrollbar-width:none;padding:0 12px}.faces::-webkit-scrollbar{display:none}.faces label{flex:0 0 min(29vw,170px)}.faces label::after{bottom:0}
  .who{grid-template-columns:1fr;padding:24px var(--pad) 0;min-height:350px;align-content:start}.who .bio{font-size:18px}
